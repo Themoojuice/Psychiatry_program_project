@@ -1,0 +1,43 @@
+name: Check public advertisements and survey
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['config/evidence_review.json']
+permissions:
+  contents: read
+jobs:
+  ads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/01_scrape_vacancies.py --refresh
+      - name: Summarise public pages without applicant data
+        run: |
+          python3 - <<'PY'
+          import csv, glob
+          with open(sorted(glob.glob('local/snapshot-*.csv'))[-1]) as f:
+              for n,r in enumerate(csv.DictReader(f),1):
+                  print("AD",n,r["site"],r["status"][:75],r["possible_rates"][:65])
+          PY
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check national RANZCP denominators on published pages
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq poppler-utils
+          fi
+          if curl -fsSL --max-time 60 'https://medicaltrainingsurvey.gov.au/Download/2026/2026%20MTS%20Report%20for%20RANZCP.pdf' -o report.pdf && head -c 5 report.pdf | grep -q '%PDF'; then
+            python3 scripts/02_parse_mts_2026.py report.pdf
+          else
+            echo "::warning::Survey source unavailable, keep recorded values pending cross-check"
+          fi
