@@ -49,6 +49,7 @@ class Screening(unittest.TestCase):
         from datetime import date
         ads=rows("data/vacancies.csv")
         for r in ads:
+            self.assertTrue(r["url"].startswith("https://") and not any(c.isspace() for c in r["url"]))
             if r["start"]: self.assertLessEqual(date.fromisoformat(r["start"]),date.fromisoformat(r["end"]))
         a=dict(ads[0],quote_aud="100")
         b=dict(a,observed="2026-12-26",quote_aud="121")

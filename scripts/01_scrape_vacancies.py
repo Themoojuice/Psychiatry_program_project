@@ -1,6 +1,6 @@
 """Refresh known public ads only. Keep a separate local observation history."""
 from core import *
-import argparse, re, time, urllib.request, urllib.robotparser, urllib.parse, hashlib
+import argparse, re, time, urllib.request, urllib.error, urllib.robotparser, urllib.parse, hashlib
 from html.parser import HTMLParser
 
 class Body(HTMLParser):
@@ -25,7 +25,14 @@ def observe(ad):
             return f.read(2500000).decode("utf-8","replace")
     if root not in rules:
         bot=urllib.robotparser.RobotFileParser()
-        bot.parse(get(root+"/robots.txt").splitlines())
+        try:
+            bot.parse(get(root+"/robots.txt").splitlines())
+        except urllib.error.HTTPError as exc:
+            # Distinguish an absent robots file from a missing job or a denial.
+            if exc.code not in (404,410): raise RuntimeError("robots HTTP "+str(exc.code))
+            bot.parse([])
+        except Exception as exc:
+            raise RuntimeError("robots unavailable "+type(exc).__name__)
         rules[root]=bot
     if not rules[root].can_fetch(UA,url): raise ValueError("robots denied")
     time.sleep(max(2,rules[root].crawl_delay(UA) or 0))
@@ -34,8 +41,8 @@ def observe(ad):
     digest=hashlib.sha256(txt.encode()).hexdigest()
     tags={"day":"day|daily","hour":"hour|hr"}
     pat=r"\$\s*([\d,]+(?:\.\d+)?)\s*(?:/|per |a |an )\s*(day|daily|hour|hr)\b"
-    vals=sorted({float(v.replace(",","")) for v,unit in re.findall(pat,txt,re.I) if re.fullmatch(tags.get(ad["unit"],"none"),unit,re.I)})
-    return digest,vals,"review closed" if re.search(r"no longer available|position filled|job expired",txt,re.I) else "review text"
+    vals=sorted({float(v.replace(",","")) for v,unit in re.findall(pat,txt,re.I) if float(v.replace(",",""))>0 and re.fullmatch(tags.get(ad["unit"],"none"),unit,re.I)})
+    return digest,vals,"review missing" if re.search(r"job (?:was )?not found",txt,re.I) and not vals else "review closed" if re.search(r"no longer available|position filled|job expired",txt,re.I) else "review text"
 
 def drift(history):
     alerts=[]
