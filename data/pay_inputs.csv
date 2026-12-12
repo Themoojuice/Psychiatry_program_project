@@ -1,0 +1,21 @@
+site_id,structure,fy,other_income,days,rate,unit,paid_hours_day,unpaid_hours_day,commute_hours_day,onboard_hours,travel_hours,callback_hours,callback_pay,housing,airfare,indemnity,fees,other_cost,super_pct
+maryborough,PAYG plus,2026,,10,1050,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+maryborough,PAYG inclusive,2026,,10,1050,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+maryborough,Direct casual,2026,,10,86.4918,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+maryborough,ABN reserve,2026,,10,1050,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+launceston,PAYG plus,2026,,10,1200,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+launceston,PAYG inclusive,2026,,10,1200,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+launceston,Direct casual,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+launceston,ABN reserve,2026,,10,1200,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bendigo,PAYG plus,2026,,10,160,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bendigo,PAYG inclusive,2026,,10,160,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bendigo,Direct casual,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bendigo,ABN reserve,2026,,10,160,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bunbury,PAYG plus,2026,,10,1600,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bunbury,PAYG inclusive,2026,,10,1600,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bunbury,Direct casual,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+bunbury,ABN reserve,2026,,10,1600,day,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+mildura,PAYG plus,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+mildura,PAYG inclusive,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+mildura,Direct casual,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12
+mildura,ABN reserve,2026,,10,,hour,8,0.5,0.5,6,4,0,0,0,0,0,0,0,12

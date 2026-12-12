@@ -1,0 +1,106 @@
+{
+  "site_id": "bendigo",
+  "name": "Bendigo",
+  "state": "VIC",
+  "architecture_fit": [
+    "B",
+    "C"
+  ],
+  "lead": "To 29 Jan · registrar",
+  "rate": "$160/h package",
+  "ask": "Obtain written acceptance for late start, paid hours on the half day, super breakdown and any extension.",
+  "training": "Three first-year places in the previous match directory. The training position description does not specify locum duties.",
+  "mentor": "Establish unit head, senior coverage per shift and access to education for non-trainees. The 2027 training role specifies College acceptance, driving licence and after-hours participation. Ask for the separate locum position description. An ED assessment service evaluation is a potential audit lead.",
+  "warning": "One ad lists accommodation and a half day. Confirm actual finishing times, ward versus ED allocation and liability overnight.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "One ad lists accommodation and a half day. Confirm actual finishing times, ward versus ED allocation and liability overnight.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -36.74875,
+    "lon": 144.28237,
+    "geo_note": "Campus helipad map pin for broad circles only, never use as a route endpoint",
+    "coordinate_source": "https://mapcarta.com/W1243889415",
+    "trail": "Bendigo Regional Park",
+    "field": "Compare box–ironbark woodland edges in spring and substrate after sustained rain. Check closures.",
+    "pmd_legal_status": "Do not plan public Onewheel travel. Use walking, public transport or a conventional bicycle. Private property requires permission.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://www.viewjobs.com.au/listing/9a1b09c6-a3ba-4e52-a493-7d90b30fbfac",
+    "https://www.pmcv.com.au/wp-content/uploads/2026/04/Health-Service-Directory-2026_updated-14042026.pdf#page=2",
+    "https://vetinari.bendigohealth.org.au/Assets/Files/Psychiatry%20Registrar%202026%20V2.pdf#page=2",
+    "https://www.pmcv.com.au/2026-first-year-psychiatry-match/",
+    "https://www.parks.vic.gov.au/places-to-see/parks/Bendigo-Regional-Park",
+    "https://vetinari.bendigohealth.org.au/Assets/Files/Psychiatry%20Registrar%202027.pdf#page=1",
+    "https://pubmed.ncbi.nlm.nih.gov/42528278/"
+  ]
+}

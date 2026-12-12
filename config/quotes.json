@@ -1,0 +1,27 @@
+{
+  "maryborough": [
+    1050,
+    "day",
+    "plus"
+  ],
+  "launceston": [
+    1200,
+    "day",
+    "plus"
+  ],
+  "mildura": [
+    null,
+    "hour",
+    "plus"
+  ],
+  "bendigo": [
+    160,
+    "hour",
+    "inc"
+  ],
+  "bunbury": [
+    1600,
+    "day",
+    "plus"
+  ]
+}

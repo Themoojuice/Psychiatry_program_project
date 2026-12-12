@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-12",
+  "weights": {
+    "clinical": 30,
+    "net": 25,
+    "mobility_ecology": 25,
+    "stability": 10,
+    "options": 10
+  },
+  "penalty_below": 40,
+  "penalty_once": 15,
+  "training_threshold": 80,
+  "gates": {
+    "cover": "No substantive on-site FRANZCP AND acute inpatient/PICU AND no written escalation ceiling",
+    "churn": "Over 60% unassisted clerical/discharge work or chronic ED boarding with negligible autonomy",
+    "fatigue": "Tighter than 1 in 4 without guaranteed fatigue leave OR evidenced unrostered callbacks",
+    "housing": "Over 10 km via undivided >60 km/h arterial, no path and mandatory car",
+    "clearance": "Over 6 weeks and no income bridge"
+  },
+  "minimum_sources": 2
+}

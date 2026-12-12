@@ -1,0 +1,108 @@
+{
+  "site_id": "maryborough",
+  "name": "Maryborough",
+  "state": "QLD",
+  "architecture_fit": [
+    "B",
+    "C"
+  ],
+  "lead": "18–31 Jan · community PHO",
+  "rate": "$1,050/day",
+  "ask": "Match to a Monday start only after allowing for travel and rest. Confirm the daily cap, home visits and a February extension.",
+  "training": "8 psychiatry PHO/registrar roles in the joint Hervey Bay and Maryborough profile. Ask the training director which post is accredited.",
+  "mentor": "Jovita Lewis listed as Fraser Coast director or nominee in June 2026. Verify who is rostered. Neighbouring Hervey Bay’s 2026 cross-specialty survey found 64% concerned about fatigue-related errors and 100% generally paid claimed overtime. Check unpaid spillover separately. This is not Maryborough psychiatry evidence.",
+  "warning": "No call advertised. Similar holiday posts use an 8–12 hour basis. Multiple ads may duplicate one role.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "No call advertised. Similar holiday posts use an 8–12 hour basis. Multiple ads may duplicate one role.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -25.52184,
+    "lon": 152.69065,
+    "geo_note": "Hospital grounds, verify the community team office separately",
+    "coordinate_source": "https://mapcarta.com/W173321032",
+    "trail": "Fay Smith Wetlands",
+    "field": "Summer wetland margins and adjacent woodland after rain. Check recent access and flood notices.",
+    "pmd_legal_status": "Conditional. Maximum capability 25 km/h, 60 kg, licence and age rules. Footpaths 12, passing pedestrians on shared paths 12. Check build date, approved method and March 2027 deadline.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://www.skilledmedical.com/job/229886/registrar-pho-psychiatry-south-eastern-qld",
+    "https://www.skilledmedical.com/job/228821/registrar-pho-psychiatry-south-eastern-qld",
+    "https://www.careers.health.qld.gov.au/__data/assets/pdf_file/0022/188401/herveybay-maryborough-facilities.pdf#page=2",
+    "https://www.careers.health.qld.gov.au/__data/assets/pdf_file/0030/188508/psychiatry-training-site.pdf",
+    "https://www.careers.health.qld.gov.au/medical-careers/resident-medical-officer-rmo-and-registrar-campaign/medical-specialty-training-programs/psychiatry",
+    "https://www.frasercoast.qld.gov.au/Services/Parks-and-Playgrounds/Parks-and-Gardens/Parks-and-Gardens-records/Fay-Smith-Wetlands",
+    "https://www.amaq.com.au/Common/Uploaded%20files/Advocacy/Campaigns/2026Campaigns/2026_HHC_Summary_RMO.pdf#page=4",
+    "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/education-and-training/elearning-courses-for-mental-health-act-2016",
+    "https://pubmed.ncbi.nlm.nih.gov/37113546/"
+  ]
+}

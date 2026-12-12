@@ -1,0 +1,107 @@
+{
+  "site_id": "bunbury",
+  "name": "Bunbury",
+  "state": "WA",
+  "architecture_fit": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "lead": "To 15 Jan · seek repeat",
+  "rate": "$1,600/day",
+  "ask": "Obtain a fresh term. Ask who covers the ward after hours and how urgent ECT transfers and supervision work now.",
+  "training": "RPTWA lists 14 Bunbury posts across levels. Confirm Stage 1 intake and geographic rotation requirements.",
+  "mentor": "Steven Blefari identified as rural training director. Confirm the local consultant for any particular vacancy. The adult clinic is reached from the Robertson Drive side of the hospital. Use that access point for a future housing route.",
+  "warning": "The WA coroner recommended prioritising ECT access in August 2026. This does not establish poor care or current availability. Community ad includes hospital call.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "The WA coroner recommended prioritising ECT access in August 2026. This does not establish poor care or current availability. Community ad includes hospital call.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -33.36672,
+    "lon": 115.64883,
+    "geo_note": "Bunbury Regional Hospital campus, confirm community clinic location",
+    "coordinate_source": "https://mapcarta.com/W1304764691",
+    "trail": "Big Swamp and Tuart Walk",
+    "field": "Try wetland margins and tuart litter after winter rain, then search sunny low vegetation for spring displays.",
+    "pmd_legal_status": "Conditional. At most 25 kg and 25 km/h on level ground. Footpaths 10. Check dimensions, road eligibility and any local exclusions before use.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://www.viewjobs.com.au/listing/729b4264-972f-4815-86c9-666a4bcab8ed",
+    "https://medcareerswa.health.wa.gov.au/wa-rural-psychiatry-training",
+    "https://www.ranzcp.org/news-analysis/ranzcp-member-profile-dr-steven-blefari",
+    "https://coronerscourt.wa.gov.au/I/inquest_into_the_death_of_bradley_craig_buswell.aspx",
+    "https://www.bunbury.wa.gov.au/play/nature-and-trails",
+    "https://www.wacountry.health.wa.gov.au/Our-services/South-West/South-West-health-services/Mental-health-services/Adult-Mental-Health-Service"
+  ]
+}

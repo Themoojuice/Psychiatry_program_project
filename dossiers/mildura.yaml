@@ -1,0 +1,107 @@
+{
+  "site_id": "mildura",
+  "name": "Mildura",
+  "state": "VIC",
+  "architecture_fit": [
+    "A",
+    "C"
+  ],
+  "lead": "Direct enquiry · no dated role",
+  "rate": "Unquoted",
+  "ask": "Test whether CL and complex psychopharmacology supervision are accessible in an unaccredited post. Obtain rotation list and travel history.",
+  "training": "PMCV lists three 2027 first-year places. Service describes all mandatory terms, including CL and child/youth. Verify actual allocation.",
+  "mentor": "Robert Lundin listed as site coordinator. PubMed links Mildura with ECT, rTMS, ADHD and AOD work. No inference about supervision quality. Confirm a suitable independent project supervisor rather than inferring availability from publications.",
+  "warning": "Ask how Aboriginal Health Unit liaison and after-hours escalation have changed after the historical Victorian coronial recommendations.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "Ask how Aboriginal Health Unit liaison and after-hours escalation have changed after the historical Victorian coronial recommendations.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -34.18624,
+    "lon": 142.14306,
+    "geo_note": "Mildura Base Public Hospital campus",
+    "coordinate_source": "https://mapcarta.com/W295344938",
+    "trail": "Kings Billabong",
+    "field": "Compare riverine litter and drier habitat in spring. A town campus is a poor proxy for accessible mallee.",
+    "pmd_legal_status": "Do not plan public Onewheel travel. Use walking, public transport or a conventional bicycle. Private property requires permission.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://www.pmcv.com.au/wp-content/uploads/2026/04/Health-Service-Directory-2026_updated-14042026.pdf#page=2",
+    "https://www.pmcv.com.au/wp-content/uploads/2026/04/Health-Service-Directory-2026_updated-14042026.pdf#page=2",
+    "https://www.pmcv.com.au/2026-first-year-psychiatry-match/",
+    "https://pubmed.ncbi.nlm.nih.gov/40049211/",
+    "https://pubmed.ncbi.nlm.nih.gov/42265846/",
+    "https://www.coronerscourt.vic.gov.au/sites/default/files/2024-07/CCOV%20Recommendations%20Report%20-%20Edition%207%20.pdf#page=11",
+    "https://www.parks.vic.gov.au/news/2020/12/17/02/36/top-circuit-walks",
+    "https://pubmed.ncbi.nlm.nih.gov/38657130/"
+  ]
+}

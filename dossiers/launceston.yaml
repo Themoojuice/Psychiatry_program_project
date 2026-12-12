@@ -1,0 +1,106 @@
+{
+  "site_id": "launceston",
+  "name": "Launceston",
+  "state": "TAS",
+  "architecture_fit": [
+    "B",
+    "D"
+  ],
+  "lead": "18 Mar–2 Apr · Northside",
+  "rate": "$1,200/day",
+  "ask": "Get the named roster for Easter, protected recovery and callback pay. Confirm which nights the consultant attends.",
+  "training": "State programme listed through September 2028. Confirm northern Stage 1 capacity and mandatory moves.",
+  "mentor": "Get the local supervising consultant and current site training coordinator from the state programme. A Launceston-affiliated neuropsychiatry case report is a lead for case discussion. Ask about paid transfer days and fatigue controls for any Hobart travel.",
+  "warning": "One weeknight per week plus one weekend in three advertised. Hold for documented fatigue relief. Count nights and weekends separately.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "One weeknight per week plus one weekend in three advertised. Hold for documented fatigue relief. Count nights and weekends separately.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -41.44701,
+    "lon": 147.14176,
+    "geo_note": "Launceston General campus only, not a proxy for dual disability",
+    "coordinate_source": "https://mapcarta.com/W29200207",
+    "trail": "Trevallyn Nature Recreation Area",
+    "field": "Autumn litter and decaying wood after rainfall. Contrast dry woodland and damp gullies on legal tracks.",
+    "pmd_legal_status": "Conditional. Under 45 kg and incapable of exceeding 25 km/h. Footpaths 15 and shared paths 25. Confirm dimensions, signage and road restrictions.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://www.cmr.com.au/job/registrar-locum-opportunity/",
+    "https://apac.globalmedics.com/jobs/373528-Locum-Psychiatry-Registrar---Inpatient-/",
+    "https://www.ranzcp.org/training-exams-and-assessments/fellowship-program/fellowship-training-programs-and-zones",
+    "https://www.ranzcp.org/become-a-psychiatrist/psychiatry-training/how-to-apply",
+    "https://parks.tas.gov.au/explore-our-parks/trevallyn-nature-recreation-area",
+    "https://pubmed.ncbi.nlm.nih.gov/41969246/",
+    "https://www.abc.net.au/news/2026-06-29/health-department-fatigue-policy-tasmanian-doctor-dies-car-crash/106852520"
+  ]
+}
