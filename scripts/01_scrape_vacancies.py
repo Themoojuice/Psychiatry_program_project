@@ -39,8 +39,8 @@ def observe(ad):
     doc=Body(); doc.feed(get(url))
     txt=" ".join(" ".join(doc.parts).split())
     digest=hashlib.sha256(txt.encode()).hexdigest()
-    tags={"day":"day|daily","hour":"hour|hr"}
-    pat=r"\$\s*([\d,]+(?:\.\d+)?)\s*(?:/|per |a |an )\s*(day|daily|hour|hr)\b"
+    tags={"day":"day|daily","hour":"hour|hr","shift":"shift"}
+    pat=r"\$\s*([\d,]+(?:\.\d+)?)\s*(?:/|per |a |an )\s*(day|daily|hour|hr|shift)\b"
     vals=sorted({float(v.replace(",","")) for v,unit in re.findall(pat,txt,re.I) if float(v.replace(",",""))>0 and re.fullmatch(tags.get(ad["unit"],"none"),unit,re.I)})
     return digest,vals,"review missing" if re.search(r"job (?:was )?not found",txt,re.I) and not vals else "review closed" if re.search(r"no longer available|position filled|job expired",txt,re.I) else "review text"
 

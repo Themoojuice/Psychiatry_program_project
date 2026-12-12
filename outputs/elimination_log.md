@@ -1,6 +1,6 @@
 # Screening decisions · 12–13 December 2026
 
-34 target areas across five states. The inventory is a starting list, not proof of vacancy coverage. Evidence is strongest for four named advertisements and one training enquiry. Focus on a mid-January transition. No hospital is permanently rejected on the basis of a repost, a survey aggregate or missing data.
+34 target areas across five states. The inventory is a starting list, not proof of vacancy coverage. The [advertisement register](../data/vacancies.csv) now has 22 rows including overlapping listings, expired windows and exceptions. Dalby and New Town are exception checks outside the original 34-area list. Focus on a mid-January transition. No hospital is permanently rejected on the basis of a repost, a survey aggregate or missing data.
 
 ## Hold for verification
 
@@ -9,6 +9,13 @@
 - **Mildura** — Direct enquiry · no dated role. Test whether CL and complex psychopharmacology supervision are accessible in an unaccredited post. Obtain rotation list and travel history.
 - **Bendigo** — To 29 Jan · registrar. Obtain written acceptance for late start, paid hours on the half day, super breakdown and any extension.
 - **Bunbury** — To 15 Jan · seek repeat. Obtain a fresh term. Ask who covers the ward after hours and how urgent ECT transfers and supervision work now.
+
+## Additional searches on 13 December
+
+- [Traralgon West CL](https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569) is the best additional January enquiry for someone seeking diagnostic work. The ad lists 08:30–16:30, 14 December to 29 January and accommodation. Ask whether the remaining shifts alone are available, who supervises and whether this includes ED boarding. A [separate HMO advertisement](https://au.seek.com/hmo-jobs/in-Traralgon-VIC-3844) is at a different grade. Do not assume a February extension.
+- [Pialba](https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00365751) advertises community PHO cover to 22 January. It provides a shorter alternative to Maryborough. [Dalby](https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372743) ends 1 January in its detailed text, conflicting with the listing header. The [Medrecruit index](https://medrecruit.medworld.com/jobs/listing/registrar/psychiatry) supplied the rates where absent on the detail page. The [Bendigo detail](https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00366986) provides a shift pattern, not a second independent assessment of the same advertisement.
+- [New Town](https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531) is a metro exception enquiry because the dates cover eight weeks and weekend shifts are advertised at $2,250. No confirmed premium after hours and package adjustment. Reject as an exception if no unusual benefit survives verification. The unit, scope, eligible grade and actual location are unconfirmed. Keep separate from dual disability.
+- [Ref 229818](https://www.skilledmedical.com/job/229818/senior-registrar-cmo-psychiatry-metropolitan-tas) explicitly labels the matching dual disability dates southern metropolitan Tasmania. This is a location warning, without proof that different advertisers describe the same vacancy. Keep outside the regional shortlist until clarified.
 
 ## Block-level exclusions and exceptions
 

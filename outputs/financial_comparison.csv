@@ -10,3 +10,9 @@ bendigo,160,hour,inclusive if applicable,8,160.00,Advertised gross only. No pers
 bunbury,1600,day,verify super,8,200.00,Advertised gross only. No personal inputs.
 bunbury,1600,day,verify super,10,160.00,Advertised gross only. No personal inputs.
 bunbury,1600,day,verify super,12,133.33,Advertised gross only. No personal inputs.
+latrobe_traralgon,160,hour,inclusive if applicable,8,160.00,Verify paid breaks.
+hervey_bay,1034,day,inclusive if applicable,8,129.25,Pialba. Illustrative hours.
+new_town,1800,shift,inclusive if applicable,12,150.00,weekday package. Advertised shift span.
+new_town,1800,shift,inclusive if applicable,24,75.00,weekday package. Stress test only if tied up for 24 h.
+new_town,2250,shift,inclusive if applicable,12,187.50,weekend package. Advertised shift span.
+new_town,2250,shift,inclusive if applicable,24,93.75,weekend package. Stress test only if tied up for 24 h.

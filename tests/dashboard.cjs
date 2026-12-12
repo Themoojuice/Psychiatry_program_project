@@ -6,6 +6,7 @@ function buffer(h){for(let m of h.matchAll(/<(?:select|input|div|output|span|tbo
 buffer(html.split('<script>')[0]);new Function('document',script)({getElementById:()=>root});
 function set(id,val){nodes[id].value=String(val);root.input({target:nodes[id]})}
 function verify(flag,msg){if(!flag)throw Error(msg)}
+verify(nodes.backups.html.includes('Traralgon West')&&nodes.backups.html.includes('$114.80/h'),'alternative cash');
 verify(nodes.paybars.html.includes('$105.00/h'),'gross');set('prior',45000);verify(nodes.paybars.html.includes('$71.40/h'),'tax calculation');
 verify(nodes.status.textContent.match(/Hold/g).length===5,'open gates');
 set('hours',12);verify(nodes.paybars.html.includes('$51.00/h'),'12 hours');

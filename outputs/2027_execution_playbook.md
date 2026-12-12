@@ -17,6 +17,19 @@ Consider the [campus survey and seasonal calendar](field_results.md) together wi
 - Northside 18 March–2 April contains twelve weekdays including [Good Friday and Easter Monday](https://worksafe.tas.gov.au/topics/laws-and-compliance/public-holidays?SQ_DESIGN_NAME=stat&st=1). Tasmania lists 30 March as generally a state public service holiday only. Do not assume this applies to a locum. At $1,200 per day the nine, ten and twelve flat-day cases are $10,800, $12,000 and $14,400 respectively, before call and any penalty adjustments.
 - Two isolated blocks would leave 45 days uncovered from 1 February through 17 March. A continuous offer covering this interval can beat a better headline rate. Compare expected cash over the whole quarter and usable days off. 
 
+## An eight-week alternative
+
+[New Town, ref JN00374531](https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531) runs 1 February–28 March. The listing shows CMO duties, a 12-hour shift, no call, accommodation and pay covering a 24-hour period. Verify written release at 20:30, actual paid breaks, shift count, fatigue relief, consultant attendance, registration grade and what happens after 20:30. No daily work frequency is inferred from seven-day coverage.
+
+| Shift | Advertised package | Per 12 hours | Per 24 hours if constrained throughout |
+| --- | ---: | ---: | ---: |
+| Weekday | $1,800 | $150.00 | $75.00 |
+| Weekend | $2,250 | $187.50 | $93.75 |
+
+At 12 hours and equal inclusions, the weekday package is below the [Traralgon CL rate](https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569) of $160/hour on the [Medrecruit index](https://medrecruit.medworld.com/jobs/listing/registrar/psychiatry). A mix with more than 26.7% weekend shifts would exceed $160 per shift hour before travel and other costs. Twenty-four hours is a sensitivity scenario. If after-shift responsibility is real, review both scope and fatigue first.
+
+A late-entry Traralgon term ending Friday 29 January would leave two calendar days to move before Monday 1 February. Maryborough ends on paper Sunday 31 January. Verify last duty and travel release for either. New Town overlaps Northside for eleven calendar days, 18–28 March inclusive. Never budget for both complete blocks. The [southern Tasmania dual disability ad](https://www.skilledmedical.com/job/229818/senior-registrar-cmo-psychiatry-metropolitan-tas) is a third, separate enquiry.
+
 ## Ten questions for workforce and a registrar, separately
 
 1. Which unit, catchment and grade? Give actual occupied beds per registrar, daily new assessment cap and the busiest day last week.

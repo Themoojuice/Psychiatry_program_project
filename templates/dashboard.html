@@ -43,8 +43,12 @@ footer{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line)}
 <details><summary class="cursor-interaction">Change income, travel, costs and callbacks</summary>
 <div class="smallgrid" id="values"></div>
 <div class="note text-small text-muted">Ten shifts are a comparison unit. Hours, overhead and costs are scenarios. Rates for each site can be changed below. Calculate one financial year at a time. Full 2% levy, uncapped super on ordinary pay only. Excludes deductions, offsets, GST, HELP and surcharges. ABN reserve comes from after-tax cash. No change is saved to your account.</div></details>
+<details><summary class="cursor-interaction">Two more options for January and February</summary>
+<div class="stack"><div class="text-small">Compare the same number of shifts with the costs, overhead and pay assumption above. The advertised packages include super where applicable. The durations here stay fixed. Availability, eligibility and release times are unknown.</div>
+<div id="backups" class="stack" aria-live="polite"></div>
+<div class="text-small"><a href="https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569" target="_blank" rel="noopener noreferrer">Traralgon West · CL</a> ends 29 January. Confirm a partial term and paid breaks. <a href="https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531" target="_blank" rel="noopener noreferrer">New Town · CMO</a> runs 1 February–28 March. Ask why the 08:30–20:30 shift covers 24 hours. If the entire day is constrained, the weekday package falls to $75 per hour before any adjustments. Metro exception only. This role overlaps Northside.</div></div></details>
 <hr>
-<div><h2>Site evidence and decision</h2><div class="text-small text-muted">12 December 2026 · Advertisements provide leads only</div></div>
+<div><h2>Site evidence and decision</h2><div class="text-small text-muted">13 December 2026 · Advertisements provide leads only</div></div>
 <label class="form-label">Site<select id="site" class="form-select"></select></label>
 <div id="detail" class="stack"></div>
 <details><summary class="cursor-interaction">Record verified checks and test weights</summary>
@@ -98,11 +102,16 @@ function render(){
  const grossOnly=el('prior').value===''; const p={prior:+el('prior').value,hours:+el('hours').value,fy:+el('fy').value};
  el('hoursOut').textContent=p.hours+' h';
  for(let [id] of fields)p[id]=+el(id).value;
- el('paybars').innerHTML='';el('money').innerHTML='';
+ el('paybars').innerHTML='';el('money').innerHTML='';el('backups').innerHTML='';
  if(fields.some(([k])=>el(k).value===''||!el(k).validity.valid)||!Number.isInteger(p.days)||p.days<1||p.sg>100||(!grossOnly&&(!el("prior").validity.valid||p.prior<40000))){
   el('caseNote').textContent='Use at least $40,000 in other income, whole positive shifts, non-negative amounts and super from 0 to 100%.';return
  }
  const m=el('basis').value;
+ const backupCases=[['Traralgon West · 8 h',160,'hour',8],['New Town weekday · 12 h',1800,'day',12],['New Town weekend · 12 h',2250,'day',12]];
+ el('backups').innerHTML=backupCases.map(([title,r,u,h])=>{
+  const v=model(r,u,m==='mixed'?'inc':m,{...p,hours:h});
+  return '<div class="fit"><span>'+title+'</span><strong class="num">'+money(grossOnly?v.cash/v.time:v.hour)+'/h</strong></div>'
+ }).join('');
  const vals=sites.map(d=>{const [rate,unit,defaultMode]=quotes[d.site_id];return rate>0?model(rate,unit,m==='mixed'?defaultMode:m,p):null});
  if(grossOnly)for(let v of vals)if(v){v.hour=v.cash/v.time;v.due=null;v.net=null}
  const cap=Math.max(1,...vals.map(v=>v?v.hour:0));
