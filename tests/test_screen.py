@@ -65,6 +65,25 @@ class Screening(unittest.TestCase):
             g=area["geometry"]
             if g["type"]=="Polygon": self.assertEqual(g["coordinates"][0][0],g["coordinates"][0][-1])
         self.assertEqual(len(rows("outputs/field_queries.csv")),60)
+    def test_field_snapshot(self):
+        sites={d["site_id"]:d["spatial_and_biome"] for d in dossiers()}
+        data=rows("data/campus_observations.csv")
+        self.assertEqual(len(data),60)
+        items={(r["site"],int(r["km"]),r["taxon"]):r for r in data}
+        for s,g in sites.items():
+            for t in ("Salticidae","Maratus","Myxomycetes","Agaricomycetes"):
+                for k in (5,15,50):
+                    r=items[s,k,t]
+                    self.assertEqual(int(r["inat_species"]),g["campus_counts"][str(k)][t])
+                    self.assertGreaterEqual(int(r["ala_occurrences"]),0)
+                    if t=="Myxomycetes": self.assertEqual(r["ala_query"],"class:Myxogastrea")
+                for key in ("inat_species","inat_observers","ala_occurrences"):
+                    vals=[int(items[s,k,t][key]) for k in (5,15,50)]
+                    self.assertEqual(vals,sorted(vals))
+        months=rows("data/seasonality.csv")
+        self.assertEqual(len(months),40)
+        self.assertEqual({(r["site"],int(r["km"]),r["taxon"]) for r in months},{k for k in items if k[1]!=5})
+        self.assertTrue(all(len(r)==15 and all(int(x)>=0 for x in list(r.values())[3:]) for r in months))
     def test_national_stays_national(self):
         records,keys=module("02")["parse"]("data/mts_2026.csv")
         self.assertEqual(records[0]["scope"],"national")

@@ -84,10 +84,31 @@
     "pmd_risk_score": null,
     "door_to_desk_km": null,
     "sealed_or_trail_pct": null,
-    "inat_salticidae_15km_species": null,
+    "inat_salticidae_15km_species": 16,
     "inat_observer_saturation": null,
     "peak_phenology_months": [],
-    "doi": null
+    "doi": null,
+    "campus_counts": {
+      "5": {
+        "Salticidae": 6,
+        "Maratus": 2,
+        "Myxomycetes": 2,
+        "Agaricomycetes": 56
+      },
+      "15": {
+        "Salticidae": 16,
+        "Maratus": 5,
+        "Myxomycetes": 3,
+        "Agaricomycetes": 94
+      },
+      "50": {
+        "Salticidae": 26,
+        "Maratus": 8,
+        "Myxomycetes": 6,
+        "Agaricomycetes": 159
+      }
+    },
+    "counts_note": "Research-grade iNaturalist species_counts totals, 13 Dec 2026 AEST. Different sampling effort. No private coordinates retrieved for routing."
   },
   "contingency": {
     "break_clause_days": null,

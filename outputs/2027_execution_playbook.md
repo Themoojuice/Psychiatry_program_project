@@ -9,6 +9,14 @@
 - **Q3** — continue a trusted 6–12 month anchor (A), or negotiate another 10–14 week block (B). Consider an 8-week sprint (D) only if the verified surplus funds 3–4 weeks of expenses, return travel and the next onboarding gap. Do not budget a seasonal premium.
 - **Q4** — reserve spring field days around suitable south-western or Victorian habitats. For route C, confirm the exact accredited rotation, supervision, protected education, mandatory external rotations, funding and formal offer before committing.
 
+Consider the [campus survey and seasonal calendar](field_results.md) together with the actual on-call roster. Reserve the inner 5 km for short outings, with access checked separately.
+
+## Calendar stress test
+
+- The 18–31 January Maryborough window contains ten weekdays including [Tuesday 26 January](https://www.qld.gov.au/recreation/travel/holidays/public). If the clinic closes and only worked days are paid, nine days at $1,050 = $9,450 gross. At ten flat days, $10,500. Verify whether holiday work, leave or a penalty applies, and whether super is included.
+- Northside 18 March–2 April contains twelve weekdays including [Good Friday and Easter Monday](https://worksafe.tas.gov.au/topics/laws-and-compliance/public-holidays?SQ_DESIGN_NAME=stat&st=1). Tasmania lists 30 March as generally a state public service holiday only. Do not assume this applies to a locum. At $1,200 per day the nine, ten and twelve flat-day cases are $10,800, $12,000 and $14,400 respectively, before call and any penalty adjustments.
+- Two isolated blocks would leave 45 days uncovered from 1 February through 17 March. A continuous offer covering this interval can beat a better headline rate. Compare expected cash over the whole quarter and usable days off. 
+
 ## Ten questions for workforce and a registrar, separately
 
 1. Which unit, catchment and grade? Give actual occupied beds per registrar, daily new assessment cap and the busiest day last week.

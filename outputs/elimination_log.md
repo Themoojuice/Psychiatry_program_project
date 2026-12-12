@@ -1,4 +1,4 @@
-# Screening decisions · 12 December 2026
+# Screening decisions · 12–13 December 2026
 
 34 target areas across five states. The inventory is a starting list, not proof of vacancy coverage. Evidence is strongest for four named advertisements and one training enquiry. Focus on a mid-January transition. No hospital is permanently rejected on the basis of a repost, a survey aggregate or missing data.
 
@@ -26,6 +26,10 @@
 - **WA** — Albany, Busselton, Geraldton, Kalgoorlie, Broome, Port Hedland. No independently verified eligible start entered.
 - **TAS** — Burnie, Devonport / Latrobe. No independently verified eligible start entered.
 - **SA** — Mount Gambier, Whyalla, Berri, Port Augusta, Port Lincoln, Murray Bridge. No independently verified eligible start entered.
+
+## Website recheck
+
+The 13 December [public page review](../data/vacancy_rechecks.csv) checked 16 listings. A readable page does not establish an available shift. Range ends, reimbursement caps, older dates and related job panels can appear as prices. Only the manually reviewed vacancy file carries a quote. [Hobart perinatal](https://www.cmr.com.au/job/psychiatry-registrar-locum-opportunity-hobart/?wpv-work-type%5B%5D=locum&wpv_aux_current_post_id=108&wpv_view_count=121-TCPID108) at $1,500/day ends 5 February with on-call. [Metropolitan WA](https://apac.globalmedics.com/jobs/373440-Locum-Psychiatry-Registrar-/) lists $160–200/hour and ends 29 January. Both remain outside the primary geography and neither covers most of February.
 
 ## Eight signals
 

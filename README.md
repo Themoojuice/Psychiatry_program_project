@@ -8,7 +8,7 @@ A first assessment of Australian psychiatry registrar and PHO locums, with a sep
 
 - [Download all files](https://github.com/Themoojuice/Psychiatry_program_project/archive/refs/heads/main.zip), extract and open **outputs/finalist_scorecard.html** in a browser. The file works offline. Only external evidence and map links use the internet.
 - Read the [2027 playbook and ten questions](outputs/2027_execution_playbook.md), [screening log](outputs/elimination_log.md), [travel rules](outputs/mobility.md), [financial scenarios](outputs/financial_comparison.csv) and [source notes](outputs/evidence.md).
-- Explore [search circles](outputs/search_areas.geojson) and [taxon queries](outputs/field_queries.csv). Approximate public campus centres are not housing, route endpoints, biological records or access permissions.
+- Read [field results and limitations](outputs/field_results.md). Explore [search circles](outputs/search_areas.geojson) and [taxon queries](outputs/field_queries.csv). Approximate public campus centres are not housing, route endpoints, biological records or access permissions.
 - Review [Maryborough](dossiers/maryborough.yaml), [Launceston](dossiers/launceston.yaml), [Mildura](dossiers/mildura.yaml), [Bendigo](dossiers/bendigo.yaml) and [Bunbury](dossiers/bunbury.yaml).
 
 ## Evidence boundaries
@@ -26,7 +26,7 @@ python run.py
 python -m unittest discover -s tests
 ```
 
-The six scripts write to local/. The YAML files use JSON syntax, a YAML 1.2 subset, to keep the offline path dependency-free. Preserve valid JSON. Edit config/quotes.json to change scenario assumptions. Every numeric comparison is illustrative. Gross public rates are the default. Other income is blank by design. Fill it only in an offline session or a private copy.
+The six numbered scripts write to local/. The separate optional scripts/seasonality.py retrieves monthly public observation totals for 15 and 50 km, without names or individual observations. The YAML files use JSON syntax, a YAML 1.2 subset, to keep the offline path dependency-free. Preserve valid JSON. Edit config/quotes.json to change scenario assumptions. Every numeric comparison is illustrative. Gross public rates are the default. Other income is blank by design. Fill it only in an offline session or a private copy.
 
 1. **Vacancies.** Run python scripts/01_scrape_vacancies.py --refresh to rescan known public ad URLs with robots checks and delays. This is a limited watchlist, not a whole-market crawler. Review candidate prices manually, including package basis and shift changes. Append verified rows with identical headers to local/reviewed.csv. Rerun to compare matching observations up to 60 days apart. No inference from unrelated postings.
 2. **Survey.** Run python scripts/02_parse_mts_2026.py private/campus.csv on a manually mapped official export matching data/mts_2026.csv. Retain scope, cohort, denominator and source. The optional PDF mode takes a downloaded 2026 RANZCP report as the argument and requires Poppler. Check the subject, question and cohort against the chart manually because a token match alone cannot establish a mapping. See data/mts_items.csv for item denominators. There is no automatic extraction from suppressed or interactive cells.
@@ -41,4 +41,4 @@ Use OSMnx 2.x with NetworkX and scikit-learn. Download a general public-area WGS
 
 ## Remaining work
 
-Resolve current employer, contract, two-source safety evidence and housing. Refresh public vacancy data and targeted direct pathways, especially regional SA. Add local denominators, independently reviewed eligible rates, taxon and observer counts. Confirm actual dates for 2028 entry. No agency endorsements or paid arrangements are inferred.
+Resolve current employer, contract, two-source safety evidence and housing. Refresh public vacancy data and targeted direct pathways, especially regional SA. Add local denominators, independently reviewed eligible rates and verified habitat assessments. Confirm actual dates for 2028 entry. No agency endorsements or paid arrangements are inferred.

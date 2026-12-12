@@ -113,11 +113,16 @@ function render(){
 function status(){
  el('status').textContent=sites.map(s=>s.name+' · '+verdict(s,cfg)).join('   /   ');
 }
+function ecology(g) {
+ if(!g.campus_counts)return '';
+ const nm=['Salticidae','Maratus','Myxomycetes','Agaricomycetes'];
+ return '<div><h3>Recorded species by search radius</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th>iNaturalist</th><th>5 km</th><th>15 km</th><th>50 km</th></tr></thead><tbody>'+nm.map(n=>'<tr><td>'+n+'</td>'+[5,15,50].map(k=>'<td class="text-end">'+esc(g.campus_counts[k][n])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="text-small text-muted">Research grade · 13 Dec 2026. Nested circles, unequal survey effort. Maratus is included in Salticidae.</div></div>'
+}
 function detail(){
  let s=getD(),g=s.spatial_and_biome,q=quotes[s.site_id];
  const link=(url,t)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+t+'</a>';
  const base='https://www.inaturalist.org/observations?lat='+g.lat+'&lng='+g.lon+'&taxon_id=48139&quality_grade=research&view=species&radius=';
- el('detail').innerHTML='<div><h3>'+esc(s.lead)+'</h3>'+esc(s.ask)+'</div><div>'+esc(s.warning)+'</div><div>'+esc(s.training)+' '+esc(s.mentor)+'</div><div><h3>'+esc(g.trail)+'</h3>'+esc(g.field)+' '+esc(g.pmd_legal_status)+'</div><div class="text-small">'+esc(g.geo_note)+' · '+link('https://www.openstreetmap.org/?mlat='+g.lat+'&mlon='+g.lon+'#map=14/'+g.lat+'/'+g.lon,'Map')+' · Salticidae '+[5,15,50].map(k=>link(base+k,k+' km')).join(' / ')+'</div><div class="text-small">Evidence · '+s.sources.map((url,i)=>link(url,(i+1)+' '+esc(url.split('/')[2].replace(/^www\./,'')))).join(' · ')+'</div>'+input('siteQuote','Scenario rate in AUD per '+q[1],q[0]);
+ el('detail').innerHTML='<div><h3>'+esc(s.lead)+'</h3>'+esc(s.ask)+'</div><div>'+esc(s.warning)+'</div><div>'+esc(s.training)+' '+esc(s.mentor)+'</div><div><h3>'+esc(g.trail)+'</h3>'+esc(g.field)+' '+esc(g.pmd_legal_status)+'</div><div class="text-small">'+esc(g.geo_note)+' · '+link('https://www.openstreetmap.org/?mlat='+g.lat+'&mlon='+g.lon+'#map=14/'+g.lat+'/'+g.lon,'Map')+' · Salticidae '+[5,15,50].map(k=>link(base+k,k+' km')).join(' / ')+'</div><div class="text-small">Evidence · '+s.sources.map((url,i)=>link(url,(i+1)+' '+esc(url.split('/')[2].replace(/^www\./,'')))).join(' · ')+'</div>'+ecology(g)+input('siteQuote','Scenario rate in AUD per '+q[1],q[0]);
  el('gateInputs').innerHTML=Object.keys(cfg.gates).map((k,i)=>'<label class="form-label">'+checks[i]+'<select id="gate'+i+'" class="form-select"><option value="unknown">Open</option><option value="pass">Verified pass</option><option value="fail">Verified fail</option></select><span class="text-small text-muted">Fail if '+esc(cfg.gates[k])+'</span></label>').join('');
  Object.keys(cfg.gates).forEach((k,i)=>el('gate'+i).value=s.gates[k].result);
  el('scoreInputs').innerHTML=Object.keys(cfg.weights).map((k,i)=>'<div>'+input('score'+i,labels[i]+' / 100',s.domains[k].score,100)+'<label class="form-label">Weight <output id="wt'+i+'">'+cfg.weights[k]+'</output><input class="form-range" type="range" min="0" max="100" id="w'+i+'" value="'+cfg.weights[k]+'"></label></div>').join('');
