@@ -1,0 +1,54 @@
+site,place,lat,lon,url,role,state
+latrobe_traralgon,Latrobe Regional Health,-38.21868,146.4721,https://mapcarta.com/W131476925,hospital area,VIC
+new_town,New Town Plaza,-42.85578,147.30526,https://mapcarta.com/W27860448,suburb reference only,TAS
+launceston,Launceston,-41.44701,147.14176,https://mapcarta.com/W29200207,hospital area,TAS
+maryborough,Maryborough,-25.52184,152.69065,https://mapcarta.com/W173321032,hospital area,QLD
+mildura,Mildura,-34.18624,142.14306,https://mapcarta.com/W295344938,hospital area,VIC
+bunbury,Bunbury,-33.36672,115.64883,https://mapcarta.com/W1304764691,hospital area,WA
+bendigo,Bendigo,-36.74875,144.28237,https://mapcarta.com/W1243889415,hospital area,VIC
+cairns,Cairns Hospital,-16.91241,145.76778,https://mapcarta.com/26915264,hospital area,QLD
+toowoomba,Toowoomba Hospital,-27.56939,151.94427,https://mapcarta.com/W42295626,hospital area,QLD
+mount_isa,Mount Isa Base Hospital,-20.73055,139.49389,https://mapcarta.com/W265523681,hospital area,QLD
+hervey_bay,Hervey Bay Hospital,-25.2987,152.82108,https://mapcarta.com/W365888762,hospital area,QLD
+ballarat,Ballarat Base Hospital,-37.55944,143.84652,https://mapcarta.com/W42156312/Map,hospital area,VIC
+shepparton,Goulburn Valley Health (Shepparton),-36.36371,145.40466,https://mapcarta.com/W27164568,hospital area,VIC
+warrnambool,Warrnambool Base Hospital,-38.38006,142.47299,https://mapcarta.com/W223101843,hospital area,VIC
+wangaratta,Northeast Health Wangaratta,-36.35422,146.31318,https://mapcarta.com/W351040236,hospital area,VIC
+wodonga,Wodonga Regional Health Service,-36.13185,146.87925,https://mapcarta.com/W52673674,hospital area,VIC
+albany,Albany Regional Hospital,-35.00347,117.90456,https://mapcarta.com/W250487543,hospital area,WA
+busselton,Busselton Health Campus,-33.6546,115.32046,https://mapcarta.com/W414832469,hospital area,WA
+kalgoorlie,Kalgoorlie Regional Hospital,-30.74094,121.47039,https://mapcarta.com/W223117302/Map,hospital area,WA
+port_hedland,Hedland Health Campus,-20.4136,118.59813,https://mapcarta.com/W934512097/Map,hospital area,WA
+burnie,North West Regional Hospital,-41.04724,145.88117,https://mapcarta.com/W90296305,hospital area,TAS
+devonport_latrobe,Mersey Community Hospital,-41.22916,146.42225,https://mapcarta.com/W90961556,hospital area,TAS
+whyalla,Whyalla Hospital,-33.0338,137.57747,https://mapcarta.com/W260699702,hospital area,SA
+port_augusta,Port Augusta Hospital and Regional Health Service,-32.50999,137.77593,https://mapcarta.com/W264288536,hospital area,SA
+port_lincoln,Port Lincoln Hospital,-34.72424,135.85025,https://mapcarta.com/W319338455,hospital area,SA
+murray_bridge,Murray Bridge Soldiers Memorial Hospital,-35.12938,139.28079,https://mapcarta.com/W336931375,hospital area,SA
+darwin,Royal Darwin Hospital,-12.35595,130.88169,https://mapcarta.com/W233929275,hospital area,NT
+orange,Orange Health Service,-33.31703,149.09307,https://mapcarta.com/W230341839,hospital area,NSW
+lismore,Lismore Base Hospital,-28.80875,153.29162,https://mapcarta.com/W332532205,hospital area,NSW
+coffs,Coffs Harbour Health Campus,-30.31772,153.09422,https://mapcarta.com/W467556458/Map,hospital area,NSW
+austin,Austin Hospital,-37.75661,145.05891,https://mapcarta.com/39608450,hospital area,VIC
+rpa,Royal Prince Alfred Hospital,-33.88918,151.18154,https://mapcarta.com/29683988,hospital area,NSW
+rbwh,Royal Brisbane and Women’s Hospital,-27.4477,153.02689,https://mapcarta.com/29603658,hospital area,QLD
+alfred,Alfred Hospital,-37.84615,144.98259,https://mapcarta.com/38582076,hospital area,VIC
+perth,Sir Charles Gairdner Hospital,-31.96764,115.81528,https://mapcarta.com/N9029271292,hospital area,WA
+hobart,Royal Hobart Hospital,-42.87991,147.32994,https://mapcarta.com/W29478206,hospital area,TAS
+ipswich,Ipswich Hospital,-27.61935,152.75919,https://mapcarta.com/W1361844807,hospital area,QLD
+sunshine,Sunshine Coast University Hospital Helipad,-26.74732,153.11368,https://mapcarta.com/W1085737601,hospital helipad,QLD
+gold,Gold Coast University Hospital,-27.96077,153.38067,https://mapcarta.com/N11254037764,campus tram stop,QLD
+mackay,Mackay Base Hospital helipad,-21.14543,149.15445,https://mapcarta.com/W568739252,hospital helipad,QLD
+townsville,Townsville University Hospital,-19.32058,146.76334,https://mapcarta.com/W582546081,hospital area,QLD
+rockhampton,Rockhampton Base Hospital,-23.38003,150.49508,https://mapcarta.com/W36669997,hospital area,QLD
+bundaberg,Bundaberg Base Hospital,-24.86887,152.33536,https://mapcarta.com/W51653416,hospital area,QLD
+geelong,University Hospital Geelong - Building B,-38.15091,144.36402,https://mapcarta.com/W30930361,hospital area,VIC
+broome,Broome Hospital,-17.96079,122.23653,https://mapcarta.com/W242335706,hospital area,WA
+canberra,Canberra Hospital,-35.34677,149.10211,https://mapcarta.com/W179102074,hospital area,ACT
+newcastle,John Hunter Hospital,-32.92191,151.69556,https://mapcarta.com/W1025992530,hospital area,NSW
+royal_adelaide,Royal Adelaide Hospital,-34.92061,138.58618,https://mapcarta.com/W182327961,hospital area,SA
+royal_melbourne,Royal Melbourne Hospital,-37.79865,144.95565,https://mapcarta.com/W5179320,hospital area,VIC
+geraldton,Geraldton Health Campus,-28.7834,114.61134,https://mapcarta.com/W946771057,hospital area,WA
+alice_springs,Alice Springs Hospital,-23.70617,133.878516,https://www.bushtrackerownersgroup.asn.au/places/410270/nt%2Balice-springs-hospital,hospital area,NT
+berri,Riverland General Hospital Berri,-34.275938,140.601525,https://www.bushtrackerownersgroup.asn.au/places/410549/sa%2Briverland-general-hospital,hospital area,SA
+mount_gambier,Mount Gambier and Districts Health Service,-37.804793,140.786685,https://www.bushtrackerownersgroup.asn.au/places/410900/sa%2Bmount-gambier-and-districts-health-service,hospital area,SA
