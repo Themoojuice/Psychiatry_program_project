@@ -3,18 +3,19 @@ import sys,urllib.parse,urllib.request,urllib.error,time,math,json
 from core import rows
 def stat(r):
     lat,lon=map(float,(r["lat"],r["lon"]))
-    a=f"(around:2200,{lat},{lon})"
-    q=f"""[out:json][timeout:35];(
+    h=2300/111195; w=h/math.cos(math.radians(lat))
+    a=f"({lat-h:.6f},{lon-w:.6f},{lat+h:.6f},{lon+w:.6f})"
+    q=f"""[out:json][timeout:50];(
     way["highway"~"^(footway|cycleway|path|pedestrian|track)$"]{a};
-    nw["shop"~"^(supermarket|convenience)$"]{a};
-    nw["leisure"~"^(park|nature_reserve)$"]{a};
+    node["shop"~"^(supermarket|convenience)$"]{a}; way["shop"~"^(supermarket|convenience)$"]{a};
+    node["leisure"~"^(park|nature_reserve)$"]{a}; way["leisure"~"^(park|nature_reserve)$"]{a};
     node["highway"="bus_stop"]{a};
     node["highway"="crossing"]{a};
     );out geom;"""
     # Geometry is needed to clip lengths. A feature vertex is only a proximity proxy.
-    u="https://overpass.private.coffee/api/interpreter?"+urllib.parse.urlencode({"data":q})
+    u="https://overpass-api.de/api/interpreter?"+urllib.parse.urlencode({"data":q})
     req=urllib.request.Request(u,headers={"User-Agent":"RegionalCampusStudy/1.0 (+https://github.com/Themoojuice/Psychiatry_program_project)"})
-    with urllib.request.urlopen(req,timeout=65) as f: obj=json.load(f)
+    with urllib.request.urlopen(req,timeout=74) as f: obj=json.load(f)
     if obj.get("remark"): raise ValueError(obj["remark"][:110])
     def xy(pt): return ((pt["lat"]-lat)*111195,(pt["lon"]-lon)*111195*math.cos(math.radians(lat)))
     def dist(pt): return math.hypot(*xy(pt))
@@ -54,4 +55,4 @@ if __name__=="__main__":
         except Exception as e:
             print("GAP",r["site"],type(e).__name__,str(e)[:140],flush=True)
             if getattr(e,"code",None) in (401,403,429): break
-        time.sleep(12)
+        time.sleep(16)

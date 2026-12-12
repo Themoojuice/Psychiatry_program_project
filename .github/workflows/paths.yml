@@ -1,4 +1,4 @@
-name: Mapped walks at outstanding campuses
+name: Campus path audit with bounded rectangles
 on:
   workflow_dispatch:
   push:
@@ -9,7 +9,7 @@ permissions:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 21
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
