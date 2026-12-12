@@ -1,4 +1,4 @@
-name: Campus path audit with bounded rectangles
+name: Complete overlapping public path checks
 on:
   workflow_dispatch:
   push:
@@ -9,9 +9,9 @@ permissions:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 21
+    timeout-minutes: 13
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - run: python3 scripts/nearby.py latrobe_traralgon darwin maryborough mildura bendigo new_town austin cairns royal_melbourne
+      - run: python3 scripts/nearby.py latrobe_traralgon fremantle cairns royal_talbot shepparton

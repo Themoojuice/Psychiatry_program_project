@@ -17,6 +17,7 @@ def pull(r,tid):
 def collect():
     records=[];names={};observations=[]
     for r in rows("config/public_areas.csv"):
+        if len(sys.argv)>1 and r["site"] not in sys.argv[1:]: continue
         for taxon,tid in targets.items():
             if geo["disabled"]:return
             try:

@@ -3,7 +3,7 @@ import sys,urllib.parse,urllib.request,urllib.error,time,math,json
 from core import rows
 def stat(r):
     lat,lon=map(float,(r["lat"],r["lon"]))
-    h=2300/111195; w=h/math.cos(math.radians(lat))
+    h=2200/111195; w=h/math.cos(math.radians(lat))
     a=f"({lat-h:.6f},{lon-w:.6f},{lat+h:.6f},{lon+w:.6f})"
     q=f"""[out:json][timeout:50];(
     way["highway"~"^(footway|cycleway|path|pedestrian|track)$"]{a};
