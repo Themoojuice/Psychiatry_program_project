@@ -1,9 +1,6 @@
 name: Second agency index check
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/skilled.py']
 permissions:
   contents: read
 jobs:
@@ -15,4 +12,3 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/skilled.py
-      - run: python3 scripts/nearby.py cairns rbwh

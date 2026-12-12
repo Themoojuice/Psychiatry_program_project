@@ -13,3 +13,4 @@ jobs:
       - run: python3 run.py
       - run: python3 -m unittest discover -s tests -v
       - run: node tests/dashboard.cjs outputs/finalist_scorecard.html local/finalist_scorecard.html
+      - run: python3 tests/browser.py

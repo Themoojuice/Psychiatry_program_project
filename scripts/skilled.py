@@ -49,7 +49,7 @@ if __name__=="__main__":
                 if not any(v in u.lower() for v in ("registrar","pho","cmo","rmo")):continue
                 hit=re.search(r"(Senior Registrar/CMO|Registrar/PHO|Resident Medical Officer|RMO|Senior Medical Officer|CMO) Psychiatry Period (.+?) Rate (.+?) Location (.+?)(?= Ref |$)",raw)
                 if hit:
-                    record=[pg,k,u,*hit.groups()[:3],hit[4][:50]]
+                    record=[pg,k,u,*hit.groups()[:3],hit[4].split(" 1 2 3")[0][:50]]
                     w.writerow(record)
                     print("SKILLED",json.dumps(record),flush=True)
                 else:

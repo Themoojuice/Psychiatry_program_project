@@ -5,4 +5,4 @@ root=Path(__file__).resolve().parent
 for p in sorted((root/"scripts").glob("[0-9][0-9]_*.py")):
     subprocess.run([sys.executable,str(p)],cwd=root,check=True)
     print(p.name,"OK")
-print("Open local/finalist_scorecard.html")
+print("Open local/START_HERE.html")

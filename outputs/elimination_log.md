@@ -1,6 +1,6 @@
 # Screening decisions · 12–13 December 2026
 
-See the [updated national review](decision.md) and [daily fieldwork comparison](daily_fieldwork.md) for the expanded assessment. The initial search covered 34 target areas across five states. The inventory is a starting list, not proof of vacancy coverage. The [advertisement register](../data/vacancies.csv) now has 22 rows including overlapping listings, expired windows and exceptions. Dalby and New Town are exception checks outside the original 34-area list. Focus on a mid-January transition. No hospital is permanently rejected on the basis of a repost, a survey aggregate or missing data.
+See the [updated national review](decision.md) and [daily fieldwork comparison](daily_fieldwork.md) for the expanded assessment. The initial search covered 34 target areas across five states. The inventory is a starting list, not proof of vacancy coverage. The [advertisement register](../data/vacancies.csv) has 23 curated rows including overlapping listings, expired windows and exceptions. Dalby and New Town are exception checks outside the original 34-area list. Focus on a mid-January transition. No hospital is permanently rejected on the basis of a repost, a survey aggregate or missing data.
 
 ## Hold for verification
 
