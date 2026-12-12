@@ -16,9 +16,28 @@ class Screening(unittest.TestCase):
         for g in self.site["gates"].values(): g.update(result="pass",evidence=["source A","source B"])
         for d in self.site["domains"].values(): d.update(score=80,evidence=["source A","source B"])
     def test_no_manufactured_clearance(self):
-        self.assertEqual(len(dossiers()),5)
+        self.assertEqual(len(dossiers()),10)
         self.assertEqual(len(rows("config/candidate_universe.csv")),34)
         for d in dossiers(): self.assertEqual(decide(d,self.cfg),("HOLD",None))
+    def test_mandatory_driving(self):
+        self.clear()
+        self.site["gates"]["driving"]["result"]="unknown"
+        self.assertEqual(decide(self.site,self.cfg),("HOLD",None))
+        self.site["gates"]["driving"]["result"]="fail"
+        self.assertEqual(decide(self.site,self.cfg),("EXCLUDE",None))
+    def test_national_data(self):
+        market=rows("data/national_market.csv")
+        self.assertEqual(len(market),112)
+        self.assertEqual(len({r["ad_id"] for r in market}),112)
+        self.assertEqual(sum(r["detail"]=="read" for r in market),64)
+        self.assertEqual(sum(r["index_end"]>="2027-02-01" for r in market),9)
+        self.assertEqual(len(rows("data/training_programmes.csv")),15)
+        self.assertEqual(sum(int(r["published_number"]) for r in rows("data/training_services.csv") if r["state"]=="VIC"),113)
+        self.assertEqual(len(rows("config/public_areas.csv")),55)
+        five={r["site"]:r for r in rows("data/local_fields.csv") if r["km"]=="5"}
+        self.assertEqual(len(five),55)
+        for d in dossiers():
+            self.assertEqual(int(five[d["site_id"]]["Salticidae"]),d["spatial_and_biome"]["campus_counts"]["5"]["Salticidae"])
     def test_penalty_once(self):
         self.clear()
         self.assertEqual(decide(self.site,self.cfg),("SCORED",80))
@@ -70,7 +89,8 @@ class Screening(unittest.TestCase):
         data=rows("data/campus_observations.csv")
         self.assertEqual(len(data),60)
         items={(r["site"],int(r["km"]),r["taxon"]):r for r in data}
-        for s,g in sites.items():
+        for s in {i[0] for i in items}:
+            g=sites[s]
             for t in ("Salticidae","Maratus","Myxomycetes","Agaricomycetes"):
                 for k in (5,15,50):
                     r=items[s,k,t]

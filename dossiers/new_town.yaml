@@ -1,0 +1,133 @@
+{
+  "site_id": "new_town",
+  "name": "New Town · CMO",
+  "state": "TAS",
+  "architecture_fit": [
+    "D"
+  ],
+  "lead": "1 Feb–28 Mar · 12 h advertised",
+  "rate": "$1,800 weekday / $2,250 weekend",
+  "ask": "Confirm eligibility, exact unit, shift count, protected breaks and unconditional handover at 20:30.",
+  "training": "Check the separate Tasmanian programme. Fellowship credit is unconfirmed.",
+  "mentor": "Request the actual consultant roster. Ask which service takes over, who handles overnight calls and how the unit covers sick leave.",
+  "warning": "Metro exception only. No call advertised but salary covers 24 hours. Use 12 paid hours for the full span or add constrained time separately. Quote defaults to a weekday.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "Metro exception only. No call advertised but salary covers 24 hours. Use 12 paid hours for the full span or add constrained time separately. Quote defaults to a weekday.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -42.85578,
+    "lon": 147.30526,
+    "geo_note": "New Town Plaza is a suburb reference, not a workplace. No clinical site inferred.",
+    "coordinate_source": "https://mapcarta.com/W27860448",
+    "trail": "New Town area",
+    "field": "Check access from actual room before valuing local counts.",
+    "pmd_legal_status": "Conditional. Under 45 kg and incapable of exceeding 25 km/h. Footpaths 15 and shared paths 25. Confirm dimensions, signage and road restrictions.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": 22,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null,
+    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "campus_counts": {
+      "1": {
+        "Salticidae": 5,
+        "Maratus": 2,
+        "Myxomycetes": 0,
+        "Agaricomycetes": 3
+      },
+      "5": {
+        "Salticidae": 14,
+        "Maratus": 3,
+        "Myxomycetes": 3,
+        "Agaricomycetes": 94
+      },
+      "15": {
+        "Salticidae": 22,
+        "Maratus": 6,
+        "Myxomycetes": 18,
+        "Agaricomycetes": 235
+      },
+      "50": {
+        "Salticidae": 23,
+        "Maratus": 6,
+        "Myxomycetes": 29,
+        "Agaricomycetes": 350
+      }
+    }
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531",
+    "https://www.ranzcp.org/training-exams-and-assessments/fellowship-program/fellowship-training-programs-and-zones",
+    "https://www.transport.tas.gov.au/road_safety_and_rules/personal_mobility_devices",
+    "https://mapcarta.com/W27860448"
+  ]
+}

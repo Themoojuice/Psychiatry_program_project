@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "weights": {
     "clinical": 30,
     "net": 25,
@@ -15,7 +15,8 @@
     "churn": "Over 60% unassisted clerical/discharge work or chronic ED boarding with negligible autonomy",
     "fatigue": "Tighter than 1 in 4 without guaranteed fatigue leave OR evidenced unrostered callbacks",
     "housing": "Over 10 km via undivided >60 km/h arterial, no path and mandatory car",
-    "clearance": "Over 6 weeks and no income bridge"
+    "clearance": "Over 6 weeks and no income bridge",
+    "driving": "Any mandatory driving, outreach, intersite transfer or callback that cannot be done with a dependable employer-provided driver or other lawful transport. Verify licence conditions separately."
   },
   "minimum_sources": 2
 }

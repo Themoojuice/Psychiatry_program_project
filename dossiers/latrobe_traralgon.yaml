@@ -1,0 +1,141 @@
+{
+  "site_id": "latrobe_traralgon",
+  "name": "Latrobe · Traralgon",
+  "state": "VIC",
+  "architecture_fit": [
+    "B",
+    "C"
+  ],
+  "lead": "14 Dec–29 Jan · liaison",
+  "rate": "$160/h package",
+  "ask": "Can the final fortnight be isolated or renewed? Get the actual ward consult list, senior hours, campus room, meals and walk to work.",
+  "training": "Four Stage 1 posts estimated for 2027. Later CL and ECT exposure described. Stage 1 clinics span Warragul, Sale, Bairnsdale and Wonthaggi.",
+  "mentor": "Dr Rebecca Fraser is listed as coordinator in the Victorian directory. Test access to stroke, medicine and neurology case reviews separately.",
+  "warning": "Check consultant continuity, handovers and cover. Historical transfer policy recommendation accepted. An anonymous report warrants a check only.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "Check consultant continuity, handovers and cover. Historical transfer policy recommendation accepted. An anonymous report warrants a check only.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -38.21868,
+    "lon": 146.4721,
+    "geo_note": "Campus centre. Staff housing and community offices are unconfirmed.",
+    "coordinate_source": "https://mapcarta.com/W131476925",
+    "trail": "Traralgon–Morwell shared path",
+    "field": "Trace the connector across the road corridor before relying on it. Check bus operating hours.",
+    "pmd_legal_status": "Plan walking, conventional cycling or transit. No public Onewheel travel.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": 18,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null,
+    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "campus_counts": {
+      "1": {
+        "Salticidae": 5,
+        "Maratus": 2,
+        "Myxomycetes": 0,
+        "Agaricomycetes": 5
+      },
+      "5": {
+        "Salticidae": 11,
+        "Maratus": 4,
+        "Myxomycetes": 0,
+        "Agaricomycetes": 41
+      },
+      "15": {
+        "Salticidae": 18,
+        "Maratus": 7,
+        "Myxomycetes": 3,
+        "Agaricomycetes": 153
+      },
+      "50": {
+        "Salticidae": 30,
+        "Maratus": 9,
+        "Myxomycetes": 58,
+        "Agaricomycetes": 461
+      }
+    }
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569",
+    "https://medrecruit.medworld.com/jobs/listing/registrar/psychiatry",
+    "https://www.pmcv.com.au/wp-content/uploads/2026/04/Health-Service-Directory-2026_updated-14042026.pdf#page=2",
+    "https://lrh.com.au/news/landmark-for-stroke-care-in-gippsland/",
+    "https://lrh.com.au/careers-and-training/medical-workforce-interns/",
+    "https://www.latrobe.vic.gov.au/news-and-media/Official_Opening_held_for_the_Traralgon_Morwell_Shared_Pathway",
+    "https://transport.vic.gov.au/road-and-active-transport/active-transport/hoverboards-and-similar-devices",
+    "https://www.coronerscourt.vic.gov.au/sites/default/files/2023-12/Coroners%20Court%20of%20Victoria%20Recommendations%20Report%20-%20Edition%206%20.pdf#page=15",
+    "https://www.reddit.com/r/ausjdocs/comments/1udvw15/how_is_psychiatry_training_at_latrobe_regional/",
+    "https://www.vic.gov.au/sites/default/files/2025-12/Victorian-Bus-Zones-and-Maps-Guide_2026.pdf#page=74",
+    "https://mapcarta.com/W131476925"
+  ]
+}

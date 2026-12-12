@@ -1,8 +1,12 @@
 # 2027 field and training plan
 
+## Revised opening plan
+
+[See the full Q1 comparison](decision.md). Confirm exact duty, clinic and housing addresses first. Separate licence eligibility from actual driving. No driving duties, mandatory car transfers or calls from inaccessible accommodation without reliable employer-funded alternatives. A walkable campus can be enough. Examine the life between shifts as well as the roster.
+
 ## Sequence
 
-- **First two days** — verify availability, site, grade, paid hours and actual cover. Start with Maryborough and the longer Tasmanian option in parallel. Ask Mildura about direct employment. Do not authorise duplicate agency submissions. Secure a named workforce contact and independent registrar for each. Record evidence privately.
+- **First two days** — verify availability, site, grade, paid hours and actual cover. Check Latrobe, Shepparton and Maryborough for January or an extension. Seek Tiwi for February and compare against New Town. Test Fremantle as a pay exception, and ask Mildura about direct employment. Do not authorise duplicate agency submissions. Secure a named workforce contact and independent registrar for each. Record evidence privately.
 - **December** — refresh CV, registration, recent referees with consent, identity, police check, child-related clearance where applicable, vaccination record, written scope, state-specific authorisation, fatigue policy and indemnity. Confirm local sign-off even if already trained elsewhere. [Queensland course and refreshers](https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/for-healthcare-providers/clinical-guidelines-policies-and-resources/cards-also-looking-for/education-and-training/elearning-courses-for-mental-health-act-2016). Obtain independent insurer confirmation of public cover, locum category, gaps and incremental premium before signing.
 - **Q1** — choose the best verified continuous January to March post, or the January bridge plus a separately secured February block. Keep a second service ready, with written start conditions, credentialing owner and expiry dates. Never count an ad as booked income. Resolve the 18–22 March overlap. Establish a March list of referees, CV, application rules and local supervisors.
 - **Q2** — prefer a 10–14 week temperate block with protected field days after rain. Monitor [PMCV](https://www.pmcv.com.au/2026-first-year-psychiatry-match/) from March. The previous cycle was 21 April–18 May. [WA rural](https://medcareerswa.health.wa.gov.au/wa-rural-psychiatry-training) opened in June. [Queensland](https://www.careers.health.qld.gov.au/medical-careers/resident-medical-officer-rmo-and-registrar-campaign/medical-specialty-training-programs/psychiatry) requires the appointment process as well as College selection. Recheck 2028 dates. Apply before the May–June review. Preserve assessments for [RPL](https://www.ranzcp.org/training-exams-and-assessments/training-support/recognition-of-prior-learning) without assuming credit.
@@ -58,4 +62,4 @@ Loss of cover, unsafe unrostered callbacks, repeated unpaid overtime, housing su
 
 ## Beta · retain or rotate
 
-At weeks 2 and 6 record actual hours, return visits, learning time, supervision, travel and field access. In May–June require five verified passes, a live score of at least 80, independent evidence, formal selection and a confirmed training route before preferring conversion. Otherwise preserve matching options and rotate to a verified alternative.
+At weeks 2 and 6 record actual hours, return visits, learning time, supervision, travel and field access. In May–June require six verified passes, a live score of at least 80, independent evidence, formal selection and a confirmed training route before preferring conversion. Otherwise preserve matching options and rotate to a verified alternative.

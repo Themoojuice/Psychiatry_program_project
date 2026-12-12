@@ -1,25 +1,18 @@
-# Regional psychiatry in 2027
+# Psychiatry placements across Australia · 2027
 
-A first assessment of Australian psychiatry registrar and PHO locums, with a separate review of pathways into accredited 2028 training. Public snapshot assembled 12–13 December 2026. All currency is AUD.
+**13 December 2026 · AUD · 10 detailed enquiries · zero cleared bookings**
 
-**Five site dossiers, zero cleared appointments.** Maryborough is the clearest dated January community lead. Verify the actual day length and extension first. Mildura is a training enquiry. Launceston needs a proper call roster. Seek fresh dates in Bunbury and confirm eligibility for a partial Bendigo block. These are enquiry priorities. Without a written roster and an independent registrar check there is no defensible safety ranking.
+Start with [the first-quarter comparison](outputs/decision.md). Test a continuous term, then compare a January liaison or recovery-unit block with February adult outpatient work. The clinical question and the training decision have different time horizons.
 
-## Start here
+- [Download the complete project](https://github.com/Themoojuice/Psychiatry_program_project/archive/refs/heads/main.zip), extract it and open **outputs/finalist_scorecard.html**. The scorecard and calculator work offline.
+- [Training](outputs/training_pathways.md) covers 15 programme entries and 47 services or locations. Look for actual epilepsy, neuropsychiatry, consultation and liaison duties, and supervised access.
+- [Fieldwork](outputs/daily_fieldwork.md) covers 55 public points, 110 taxon lists, monthly activity at 13 locations and 13 neighbourhood screens. [Travel rules](outputs/mobility.md) and actual living arrangements need independent confirmation.
+- [The market snapshot](data/national_market.csv) contains 112 Australian ad IDs at 46 localities. [The first review](outputs/elimination_log.md) began with [34 areas](config/candidate_universe.csv) and [22 ad records](data/vacancies.csv) across agencies. They overlap. An ad ID cannot establish an unfilled vacancy.
+- [Playbook and ten questions](outputs/2027_execution_playbook.md) · [evidence limits](outputs/evidence.md) · [site files](dossiers) · [larger-radius survey](outputs/field_results.md).
 
-- [Download all files](https://github.com/Themoojuice/Psychiatry_program_project/archive/refs/heads/main.zip), extract and open **outputs/finalist_scorecard.html** in a browser. The file works offline. Only external evidence and map links use the internet.
-- Read the [2027 playbook and ten questions](outputs/2027_execution_playbook.md), [screening log](outputs/elimination_log.md), [travel rules](outputs/mobility.md), [financial scenarios](outputs/financial_comparison.csv) and [source notes](outputs/evidence.md).
-- Read [field results and limitations](outputs/field_results.md). Explore [search circles](outputs/search_areas.geojson) and [taxon queries](outputs/field_queries.csv). Approximate public campus centres are not housing, route endpoints, biological records or access permissions.
-- Review [Maryborough](dossiers/maryborough.yaml), [Launceston](dossiers/launceston.yaml), [Mildura](dossiers/mildura.yaml), [Bendigo](dossiers/bendigo.yaml) and [Bunbury](dossiers/bunbury.yaml).
+No named staff room, local MTS result, actual hours, individual indemnity premium, guaranteed 2028 post or final placement has been established. Verify occupation, housing, roster, travel and supervision. Nothing contacts employers, represents applicants or books work.
 
-## Two alternatives for the gap
-
-[Traralgon West](https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569) advertises liaison work to 29 January. A partial term would need written approval. [New Town](https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531) advertises a separate eight-week psychiatry CMO block starting 1 February. Check eligibility and the 24-hour wording. The combined calendar is a contingency with a weekend for interstate relocation. New Town is outside the primary regional filter. See [the calendar stress test](outputs/2027_execution_playbook.md#calendar-stress-test) before comparing these packages.
-
-## Evidence boundaries
-
-The [universe](config/candidate_universe.csv) contains 34 locations including 29 watch areas. [Advertisements](data/vacancies.csv) are discovery records, not unique vacancies or live confirmations. Dates reflect review, not first posting. Syndicated or repeated agency ads cannot corroborate safety. No contemporary campus MTS value, named accommodation, actual hours, individual indemnity quote or guaranteed 2028 post has been established. Open questions remain visible. No contact, application or booking is made by this code.
-
-Keep personal data, roster records, private addresses and any correspondence completely outside version control. This repository is public. Work on a private local copy. Never upload regenerated reports containing private data. Files in local/ and private/ are ignored.
+**This project is public.** Keep personal, clinical, recruitment, route, address and financial information outside version control. Only use private offline copies for personal inputs. The local/ and private/ folders are ignored.
 
 ## Run locally
 

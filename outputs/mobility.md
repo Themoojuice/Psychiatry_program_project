@@ -32,4 +32,4 @@ Outside scope. No public e-skateboard travel assumed. [Source 1](https://www.nsw
 
 ## NT
 
-Outside scope. Single-wheel classification unresolved. Do not infer permission from a scooter scheme. [Source 1](https://nt.gov.au/driving/rego/getting-an-nt-registration/vehicle-standards)
+Assume no private public-road or path use. The [Territory road safety plan](https://roadsafety.nt.gov.au/_media/documents/towards-zero-road-safety-action-plan-2024-2028.pdf#page=26) differentiates the commercial scheme and private devices, including single wheels. Verify any later amendment or exemption. Plan around walking, buses or conventional cycling.

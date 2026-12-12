@@ -1,0 +1,113 @@
+ad_id,state,locality,stream,index_start,index_end,quote_aud,unit,triage,detail,text_flags,check,url,page
+jn00374060,NSW,Bega,psychiatry,2026-12-14,2027-01-30,170,hour,outside scope,read,call wording / room mentioned / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374060,1
+jn00373376,NSW,Bega,in patient,2026-12-14,2027-01-30,160,hour,outside scope,read,call wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00373376,2
+jn00370228,NSW,Campbelltown,psychiatry,,2026-12-31,140,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00370228,4
+jn00374485,NSW,Campbelltown,psychiatry,2027-01-11,2027-01-29,140,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374485,1
+jn00368437,NSW,Campbelltown,adult,,2027-01-31,115,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00368437,4
+jn00355652,NSW,Caringbah,adult,,2027-01-31,115,hour,outside scope,read,call wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00355652,6
+jn00365397,NSW,Coffs Harbour,adult,,2027-01-31,150,hour,outside scope,read,room mentioned / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00365397,5
+jn00372073,NSW,Cudgen,psychiatry,2027-01-04,2027-01-12,145,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372073,3
+jn00369614,NSW,Cudgen,psychiatry,2027-01-04,2027-01-12,145,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369614,4
+jn00369348,NSW,Dubbo,consultant liaison,2026-12-21,2026-12-24,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00369348,5
+jn00371466,NSW,Dubbo,addiction,2027-01-25,2027-01-31,150,hour,outside scope,read,travel + room / CMO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-addiction/jn00371466,3
+jn00373657,NSW,East Maitland,psychiatry,,2026-12-18,120,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00373657,1
+jn00374047,NSW,East Maitland,psychiatry,,2026-12-18,137,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374047,1
+jn00366690,NSW,Gosford,in patient,,2027-01-31,140,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00366690,5
+jn00363617,NSW,Gosford,in patient,,2027-01-31,140,hour,outside scope,read,room mentioned,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00363617,6
+jn00369472,NSW,Goulburn,in patient,2026-12-21,2027-02-01,150,hour,reconcile,read,call wording / room mentioned / weekend wording,Body ends 1 Jan. Header ends 1 Feb. Exclude pending clarification.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369472,3
+jn00364999,NSW,Goulburn,in patient,,2027-02-12,150,hour,outside scope,read,call wording / room mentioned / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00364999,6
+jn00363582,NSW,Hamlyn Terrace,child and adolescent,,2027-01-31,140,hour,outside scope,read,room mentioned,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-child-and-adolescent/jn00363582,6
+jn00363583,NSW,Hamlyn Terrace,in patient,,2027-01-31,140,hour,outside scope,read,room mentioned,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00363583,6
+jn00361551,NSW,Hamlyn Terrace,psychiatry,,2027-01-31,130,hour,outside scope,read,room mentioned,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00361551,6
+jn00370631,NSW,Hornsby,in patient,,2027-01-03,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00370631,4
+jn00374875,NSW,Hornsby,psychiatry,2027-01-21,2027-01-30,150,hour,reconcile,read,,"Three individual shifts, not continuous.",https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374875,1
+jn00371555,NSW,Kogarah,psychiatry,,2027-01-31,150,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371555,3
+jn00374160,NSW,Kogarah,adult,2027-02-01,2027-04-04,150,hour,outside scope,read,call wording,Three-site availability requested. Outside core geography.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00374160,1
+jn00371501,NSW,Lismore,psychiatry,,2026-12-24,145,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371501,3
+jn00371029,NSW,Lismore,psychiatry,2026-12-21,2026-12-29,145,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371029,4
+jn00373154,NSW,Lismore,psychiatry,2027-01-11,2027-01-24,145,hour,outside scope,read,call wording / travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00373154,2
+jn00374538,NSW,Lismore,psychiatry,2027-01-04,2027-01-29,145,hour,outside scope,read,travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374538,1
+jn00371539,NSW,Lismore,psychiatry,2027-01-18,2027-01-29,145,hour,outside scope,read,call wording / travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371539,3
+jn00369619,NSW,Lismore,psychiatry,2027-01-18,2027-01-29,145,hour,outside scope,read,call wording / travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369619,4
+jn00369623,NSW,Lismore,psychiatry,2026-12-21,2027-01-29,145,hour,outside scope,read,call wording / travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369623,4
+jn00367691,NSW,Lismore,psychiatry,,2027-01-29,145,hour,outside scope,read,call wording / travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00367691,5
+jn00356839,NSW,Lismore,child and adolescent,,2027-01-31,145,hour,reconcile,read,call wording / travel + room,Split dates. Only 30–31 January 2027 in latest window.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-child-and-adolescent/jn00356839,6
+jn00369606,NSW,Lismore,psychiatry,,2027-02-26,145,hour,outside scope,read,travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369606,4
+jn00371028,NSW,Lismore,psychiatry,2027-01-04,2027-04-02,145,hour,outside scope,read,travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371028,4
+jn00369473,NSW,North Ryde,in patient,2026-12-22,2026-12-31,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369473,4
+jn00372154,NSW,Orange,child and adolescent,,2026-12-18,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-child-and-adolescent/jn00372154,3
+jn00373402,NSW,Orange,psychiatry,2026-12-14,2026-12-30,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00373402,2
+jn00369344,NSW,Orange,addiction,2026-12-19,2026-12-30,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-addiction/jn00369344,5
+jn00364897,NSW,Orange,psychiatry,,2027-01-01,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00364897,6
+jn00368925,NSW,Orange,in patient,2027-01-18,2027-01-25,150,hour,outside scope,read,call wording / travel + room / CMO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00368925,5
+jn00369349,NSW,Orange,community,2027-01-04,2027-01-31,150,hour,outside scope,read,travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00369349,5
+jn00368924,NSW,Orange,forensic,2027-01-04,2027-01-31,150,hour,outside scope,read,call wording / travel + room / CMO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-forensic/jn00368924,5
+jn00354393,NSW,Orange,community,,2027-01-31,150,hour,outside scope,read,room mentioned / CMO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00354393,6
+jn00354339,NSW,Orange,psychiatry,,2027-01-31,150,hour,reconcile,unavailable,,Detail page unavailable.,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00354339,6
+jn00364287,NSW,Penrith,psychiatry,,2027-01-31,150,hour,outside scope,read,CMO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00364287,6
+jn00372213,NSW,Sydney,in patient,2027-01-03,2027-01-30,160,hour,reconcile,read,,Body ends 29 Jan. Header ends 30 Jan.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00372213,3
+jn00356106,NSW,Sydney,psychiatry,,2027-01-31,150,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00356106,6
+jn00371210,NSW,Wagga Wagga,in patient,,2026-12-16,170,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00371210,4
+jn00369393,NSW,Wagga Wagga,in patient,,2026-12-16,170,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369393,5
+jn00369392,NSW,Wagga Wagga,in patient,2026-12-31,2027-01-20,170,hour,outside scope,read,room mentioned,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369392,5
+jn00373067,NSW,Wagga Wagga,psychiatry,,2027-01-29,170,hour,outside scope,read,room mentioned / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00373067,2
+jn00369394,NSW,Wagga Wagga,in patient,,2027-01-29,170,hour,outside scope,read,room mentioned / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369394,4
+jn00368746,NSW,Wagga Wagga,in patient,,2027-02-05,150,hour,outside scope,read,travel + room / CMO / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00368746,5
+jn00371967,NSW,Waratah,in patient,,2026-12-13,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00371967,3
+jn00371605,NSW,Waratah,psychiatry,2026-12-14,2026-12-18,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371605,3
+jn00371965,NSW,Waratah,adult,2026-12-14,2026-12-20,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371965,2
+jn00371964,NSW,Waratah,adult,2026-12-21,2026-12-25,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371964,3
+jn00371370,NSW,Waratah,psychiatry,2026-12-21,2026-12-25,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371370,3
+jn00371369,NSW,Waratah,psychiatry,2026-12-28,2027-01-01,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371369,3
+jn00371963,NSW,Waratah,adult,2026-12-28,2027-01-03,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371963,2
+jn00371366,NSW,Waratah,psychiatry,2027-01-04,2027-01-08,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371366,3
+jn00371962,NSW,Waratah,adult,2027-01-04,2027-01-10,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371962,2
+jn00372115,NSW,Waratah,community,2027-01-11,2027-01-15,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00372115,3
+jn00371961,NSW,Waratah,adult,2027-01-11,2027-01-17,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371961,2
+jn00371960,NSW,Waratah,adult,2027-01-18,2027-01-22,200,hour,reconcile,read,,Body ends 24 Jan. Header ends 22 Jan.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371960,2
+jn00371362,NSW,Waratah,psychiatry,2027-01-18,2027-01-22,200,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371362,3
+jn00371356,NSW,Waratah,psychiatry,2027-01-25,2027-01-29,200,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371356,3
+jn00371959,NSW,Waratah,adult,2027-01-25,2027-01-31,200,hour,outside scope,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00371959,2
+jn00368106,NSW,Westmead,psychiatry,,2027-01-11,120,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00368106,5
+jn00366269,NT,Alice Springs,child and adolescent,2026-12-20,2026-12-31,1280,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-child-and-adolescent/jn00366269,5
+jn00366272,NT,Alice Springs,consultant liaison,2026-12-21,2027-01-25,1280,day,exception enquiry,read,call wording / travel + room,"CATT and CL. Check proportion of each, backup and callbacks.",https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00366272,5
+jn00374111,NT,Tiwi,adult,2027-02-01,2027-03-16,150,hour,NT exception,read,travel + room,"Confirm exact clinic, hours, no driving and on-site accommodation.",https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00374111,1
+jn00370349,QLD,Caboolture,psychiatry,,2027-01-31,1104,day,additional review,read,travel + room / PHO / relief / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00370349,2
+jn00355719,QLD,Caboolture,psychiatry,,2027-01-31,1104,day,additional review,read,call wording / travel + room / relief / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00355719,6
+jn00369861,QLD,Cairns North,community,,2027-01-31,1034,day,regional enquiry,read,travel + room / PHO / remote,"Remote community. Verify travel, local eligibility and prior employer rules.",https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00369861,4
+jn00365038,QLD,Cairns North,psychiatry,,2027-01-31,1034,day,regional enquiry,read,travel + room / PHO,Day PHO. Check current employer rules and whether the term can be split.,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00365038,5
+jn00356634,QLD,Cairns North,psychiatry,,2027-01-31,1034,day,regional enquiry,read,travel + room / PHO,"Possible duplication. Confirm employer, duties and local eligibility.",https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00356634,6
+jn00372743,QLD,Dalby,psychiatry,,2027-01-22,1070,day,reconcile,read,travel + room / PHO,Body ends 1 Jan. Header ends 22 Jan. Exclude pending clarification.,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372743,1
+jn00372407,QLD,Pialba,in patient,2026-12-29,2027-01-01,1034,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00372407,2
+jn00365641,QLD,Pialba,in patient,2027-01-11,2027-01-15,1034,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00365641,5
+jn00365751,QLD,Pialba,community,,2027-01-22,1034,day,regional enquiry,read,travel + room / PHO,Pialba community cover. Separate from Maryborough.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00365751,1
+jn00369936,QLD,Southport,in patient,,2027-01-31,1019,day,additional review,read,call wording / travel + room / PHO,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00369936,4
+jn00369850,SA,Adelaide,psychiatry,,2026-12-24,183,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369850,4
+jn00369530,SA,Adelaide,psychiatry,2026-12-31,2027-01-15,183,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369530,2
+jn00372427,SA,Tranmere,psychiatry,,2026-12-31,183,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372427,2
+jn00368646,SA,Tranmere,child and adolescent,,2027-01-31,183,hour,additional review,read,travel + room,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-child-and-adolescent/jn00368646,5
+jn00369854,SA,Woodville South,psychiatry,2026-12-21,2026-12-31,183,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369854,2
+jn00362827,TAS,New Town,community,,2026-12-31,1500,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00362827,6
+jn00367442,TAS,New Town,psychiatry,,2027-01-05,1800,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00367442,5
+jn00371710,TAS,New Town,community,,2027-01-07,1200,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00371710,3
+jn00368366,TAS,New Town,community,2027-01-01,2027-02-26,1400,day,additional review,read,call wording / travel + room / senior CMO / CMO,Senior CMO grade. Confirm eligibility before relying on it.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00368366,5
+jn00374531,TAS,New Town,psychiatry,2027-02-01,2027-03-28,1800,shift,CMO check,read,no call stated / room mentioned / CMO,"CMO eligibility, 12-hour duty versus 24-hour pay wording.",https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374531,1
+jn00366986,VIC,Bendigo,psychiatry,,2027-01-29,160,hour,regional enquiry,read,room mentioned,"Half day each week. Check licence, partial term and grade.",https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00366986,1
+jn00374804,VIC,Box Hill,in patient,,2027-01-31,159,hour,additional review,read,call wording / weekend wording,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00374804,1
+jn00372236,VIC,Fairfield,forensic,,2027-01-31,150,hour,additional review,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-forensic/jn00372236,1
+jn00370694,VIC,Footscray,psychiatry,,2027-01-01,160,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00370694,4
+jn00368477,VIC,Ravenhall,forensic,2026-12-14,2027-01-01,150,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-forensic/jn00368477,1
+jn00363589,VIC,Shepparton,psychiatry,,2027-01-29,160,hour,reconcile,read,travel + room / PARC,Body ends 31 Jan. Header ends 29 Jan. Possible overlap with 370945.,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00363589,4
+jn00370945,VIC,Shepparton,psychiatry,,2027-01-29,160,hour,regional enquiry,read,travel + room / PARC,"PARC. Check actual address, travel and overlap with 363589.",https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00370945,4
+jn00373569,VIC,Traralgon West,consultant liaison,2026-12-14,2027-01-29,160,hour,CL priority,read,room mentioned,"Verify partial term, consultation mix and written on-site housing.",https://medrecruit.medworld.com/jobs/registrar/psychiatry-consultant-liaison/jn00373569,1
+jn00373379,VIC,Werribee,in patient,2026-12-21,2027-01-31,140,hour,additional review,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-in-patient/jn00373379,2
+jn00372053,WA,Bentley,addiction,,2026-12-22,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-addiction/jn00372053,1
+jn00369785,WA,Bentley,psychiatry,,2027-01-03,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00369785,4
+jn00373175,WA,Bunbury,community,2026-12-14,2027-01-15,1600,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00373175,2
+jn00373986,WA,Fremantle,community,2026-12-29,2027-01-22,1800,day,exception enquiry,read,travel + room / local preferred,Local WA preferred. Confirm community versus inpatient.,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00373986,1
+jn00373929,WA,Fremantle,community,,2027-01-29,1800,day,exception enquiry,read,travel + room / local preferred,"Local WA preferred. Confirm remaining dates, transport and final release.",https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00373929,1
+jn00368202,WA,Kalgoorlie,community,,2027-01-03,1800,day,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00368202,5
+jn00372357,WA,Midland,psychiatry,2026-12-21,2026-12-31,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372357,2
+jn00372587,WA,Midland,psychiatry,2026-12-21,2026-12-31,300,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00372587,2
+jn00371797,WA,Mount Nasura,psychiatry,2027-01-11,2027-01-29,150,hour,additional review,read,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00371797,3
+jn00374974,WA,Shenton Park,psychiatry,2026-12-14,2026-12-15,200,hour,prior window,outside dates,,,https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00374974,1

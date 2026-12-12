@@ -1,0 +1,118 @@
+{
+  "site_id": "shepparton",
+  "name": "Shepparton · PARC",
+  "state": "VIC",
+  "architecture_fit": [
+    "A",
+    "B"
+  ],
+  "lead": "To 29 Jan · residential recovery",
+  "rate": "$160/h package",
+  "ask": "Request a split and an extension, precise PARC location, daytime bed load, off-site duties and cover for deterioration.",
+  "training": "Goulburn Valley Health was listed with three estimated first-year places. No automatic transition.",
+  "mentor": "Ask what the medical review sessions cover, the consultant attendance pattern and who manages after-hours escalation.",
+  "warning": "Two similar adverts may overlap. The service describes a community residence. Main hospital distances could mislead.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "Two similar adverts may overlap. The service describes a community residence. Main hospital distances could mislead.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -36.36371,
+    "lon": 145.40466,
+    "geo_note": "Hospital area proxy only. The community PARC is a separate destination.",
+    "coordinate_source": "https://mapcarta.com/W27164568",
+    "trail": "Local public transport and shops",
+    "field": "Verify the room-to-PARC walk and weekend service. Ask about river corridor access from that location.",
+    "pmd_legal_status": "Plan walking, conventional cycling or transit. No public Onewheel travel.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null,
+    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "campus_counts": {
+      "5": {
+        "Salticidae": 12,
+        "Maratus": 2,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 12
+      }
+    }
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00370945",
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry/jn00363589",
+    "https://gvhealth.org.au/our-services/mental-health-services/prevention-and-recovery-care-16/",
+    "https://www.pmcv.com.au/wp-content/uploads/2026/04/Health-Service-Directory-2026_updated-14042026.pdf#page=2",
+    "https://transport.vic.gov.au/road-and-active-transport/active-transport/hoverboards-and-similar-devices",
+    "https://mapcarta.com/W27164568"
+  ]
+}

@@ -23,5 +23,30 @@
     1600,
     "day",
     "plus"
+  ],
+  "latrobe_traralgon": [
+    160,
+    "hour",
+    "inc"
+  ],
+  "darwin": [
+    150,
+    "hour",
+    "inc"
+  ],
+  "shepparton": [
+    160,
+    "hour",
+    "inc"
+  ],
+  "new_town": [
+    1800,
+    "day",
+    "inc"
+  ],
+  "fremantle": [
+    1800,
+    "day",
+    "inc"
   ]
 }

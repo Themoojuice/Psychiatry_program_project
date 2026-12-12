@@ -33,6 +33,10 @@
     "clearance": {
       "result": "unknown",
       "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
     }
   },
   "domains": {
@@ -89,6 +93,12 @@
     "peak_phenology_months": [],
     "doi": null,
     "campus_counts": {
+      "1": {
+        "Salticidae": 1,
+        "Maratus": 1,
+        "Myxomycetes": 0,
+        "Agaricomycetes": 3
+      },
       "5": {
         "Salticidae": 8,
         "Maratus": 2,

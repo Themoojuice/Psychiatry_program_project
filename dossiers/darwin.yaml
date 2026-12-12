@@ -1,0 +1,131 @@
+{
+  "site_id": "darwin",
+  "name": "Darwin · Tiwi lead",
+  "state": "NT",
+  "architecture_fit": [
+    "A",
+    "B",
+    "C"
+  ],
+  "lead": "1 Feb–16 Mar · adult outpatients",
+  "rate": "$150/h package",
+  "ask": "Require the physical clinic and room, start and finish times, paid hours, confirmation of no driving, and no unplanned ward relief.",
+  "training": "Top End advertises unaccredited work. College guidance includes August starts. Verify current programme renewal and CL capacity.",
+  "mentor": "Ask for a named on-site outpatient supervisor and consult meetings with neurology. The presence of a neurology department alone is insufficient.",
+  "warning": "NT Health distinguishes Parap from Tiwi facilities. No clinic match confirmed. August hospital-wide industrial concern warrants checking current redeployment rules.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "NT Health distinguishes Parap from Tiwi facilities. No clinic match confirmed. August hospital-wide industrial concern warrants checking current redeployment rules.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -12.35595,
+    "lon": 130.88169,
+    "geo_note": "Royal Darwin Hospital area used as a conditional comparison. Ad says Tiwi. Clinic may be elsewhere.",
+    "coordinate_source": "https://mapcarta.com/W233929275",
+    "trail": "Casuarina Coastal Reserve",
+    "field": "A walk from Royal Darwin Hospital is listed. Check closures before going.",
+    "pmd_legal_status": "Private board use on public routes assumed unavailable. Confirm any current NT exemption separately.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null,
+    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "campus_counts": {
+      "1": {
+        "Salticidae": 6,
+        "Maratus": 0,
+        "Myxomycetes": 0,
+        "Agaricomycetes": 4
+      },
+      "5": {
+        "Salticidae": 12,
+        "Maratus": 0,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 21
+      }
+    }
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry-adult/jn00374111",
+    "https://www.viewjobs.com.au/listing/dc277401-00a4-4660-8418-2aee3c97cc27",
+    "https://nt.gov.au/wellbeing/mental-health/hospital-mental-health-services/top-end?SQ_PAINT_LAYOUT_NAME=multi&curr=186420&print=yes",
+    "https://healthjobs.nt.gov.au/explore-health-sectors/medical/registrar",
+    "https://nt.gov.au/parks/regions/darwin/check-park-open-darwin/casuarina-coastal-reserve",
+    "https://nt.gov.au/wellbeing/hospitals-health-services/royal-darwin-hospital/services-at-royal-darwin-hospital",
+    "https://healthjobs.nt.gov.au/explore-health-sectors/medical/specialists/mental-health?SQ_PAINT_LAYOUT_NAME=multi&curr=383204&print=yes",
+    "https://www.ranzcp.org/become-a-psychiatrist/psychiatry-training/how-to-apply",
+    "https://www.ranzcp.org/training-exams-and-assessments/fellowship-program/fellowship-training-programs-and-zones",
+    "https://roadsafety.nt.gov.au/_media/documents/towards-zero-road-safety-action-plan-2024-2028.pdf#page=26",
+    "https://www.ama.com.au/content/media-releases/Articles/2026/Doctors-and-nurses-demand-urgent-%27Code-Yellow%27-declaration-at-Royal-Darwin-Hospital-amid-ongoing-cri.aspx?name=Doctors-and-nurses-demand-urgent-%27Code-Yellow%27-declaration-at-Royal-Darwin-Hospital-amid-ongoing-cri",
+    "https://mapcarta.com/W233929275"
+  ]
+}

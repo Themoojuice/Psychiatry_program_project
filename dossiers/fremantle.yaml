@@ -1,0 +1,119 @@
+{
+  "site_id": "fremantle",
+  "name": "Fremantle · WA",
+  "state": "WA",
+  "architecture_fit": [
+    "B",
+    "D"
+  ],
+  "lead": "To 29 Jan · community",
+  "rate": "$1,800/day package",
+  "ask": "Check interstate eligibility, number of paid days, cancellation terms, whether appointments are clinic-based and transport for visits.",
+  "training": "Metro WA entry is separate from country recruitment. No offer assumed.",
+  "mentor": "Request senior roster, medical liaison access and exact duties, including relief away from the clinic.",
+  "warning": "Local registrars preferred. One listing ends 22 January and the other 29 January. Do not sum them.",
+  "kill_switch_pass": null,
+  "gates": {
+    "cover": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "churn": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "fatigue": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "housing": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "clearance": {
+      "result": "unknown",
+      "evidence": []
+    },
+    "driving": {
+      "result": "unknown",
+      "evidence": []
+    }
+  },
+  "domains": {
+    "clinical": {
+      "score": null,
+      "evidence": []
+    },
+    "net": {
+      "score": null,
+      "evidence": []
+    },
+    "mobility_ecology": {
+      "score": null,
+      "evidence": []
+    },
+    "stability": {
+      "score": null,
+      "evidence": []
+    },
+    "options": {
+      "score": null,
+      "evidence": []
+    }
+  },
+  "proxies": {
+    "csdr_90d_multistream": null,
+    "rate_hourly_aud": null,
+    "direct_hire_available": null,
+    "substantive_smo_ratio": null,
+    "mts_2026_supervision_pct": null,
+    "mts_2026_bullying_flag": null,
+    "accreditation_risk": null,
+    "shock_review": "Local registrars preferred. One listing ends 22 January and the other 29 January. Do not sum them.",
+    "independent_peer_report": null
+  },
+  "financials": {
+    "effective_net_hourly_aud": null,
+    "accommodation_verified_km": null,
+    "flights_covered": null
+  },
+  "spatial_and_biome": {
+    "lat": -32.05746,
+    "lon": 115.753,
+    "geo_note": "Fremantle Hospital proxy only. Clinic location not confirmed.",
+    "coordinate_source": "https://mapcarta.com/W47125731",
+    "trail": "Fremantle hospital precinct",
+    "field": "Check legal walking routes to accommodation and groceries after confirming the actual clinic.",
+    "pmd_legal_status": "Conditional. At most 25 kg and 25 km/h on level ground. Footpaths 10. Check dimensions, road eligibility and any local exclusions before use.",
+    "pmd_risk_score": null,
+    "door_to_desk_km": null,
+    "sealed_or_trail_pct": null,
+    "inat_salticidae_15km_species": null,
+    "inat_observer_saturation": null,
+    "peak_phenology_months": [],
+    "doi": null,
+    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "campus_counts": {
+      "5": {
+        "Salticidae": 10,
+        "Maratus": 5,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 20
+      }
+    }
+  },
+  "contingency": {
+    "break_clause_days": null,
+    "credentialing_lead_weeks": null,
+    "ranzcp_2028_bridge_viable": null
+  },
+  "sources": [
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00373929",
+    "https://medrecruit.medworld.com/jobs/registrar/psychiatry-community/jn00373986",
+    "https://www.viewjobs.com.au/listing/1cce8b6d-13cc-4a29-9585-ce61549639bd",
+    "https://www.smhs.health.wa.gov.au/Our-services/Mental-health/Fiona-Stanley-and-Fremantle-Hospitals/Adult-mental-health-18-to-65-years/Community-mental-health-services",
+    "https://www.wa.gov.au/organisation/road-safety-commission/erideable-definitions-and-buying-guide",
+    "https://www.ranzcp.org/become-a-psychiatrist/psychiatry-training/how-to-apply",
+    "https://mapcarta.com/W47125731"
+  ]
+}
