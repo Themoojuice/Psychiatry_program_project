@@ -1,0 +1,15 @@
+private/
+local/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.pdf
+*.eml
+*.gpx
+*.sqlite*
+*.log
+*.local.*
+*.xlsx
+*.docx
+*.mbox
