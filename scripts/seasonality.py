@@ -21,7 +21,7 @@ def audit():
             print("BIENAME",token,json.dumps([[t.get(k) for k in ("name","rank","taxonomicStatus","class","phylum")] for t in rows1[:4]]),flush=True)
         except Exception as e: print("BIE error",token,type(e).__name__)
     base_url="https://biocache-ws.ala.org.au/ws/occurrences/search"
-    for query in ["genus:Physarum","class:Myxogastria","class:Myxomycetes","phylum:Myxomycota","order:Physarales","class:Myxomycetia"]:
+    for query in ["class:Myxogastrea","genus:Physarum","class:Myxogastria","class:Myxomycetes","phylum:Myxomycota","order:Physarales","class:Myxomycetia"]:
         try:
             d=request(base_url,q=query,facets="class,phylum",pageSize=0)
             print("ALA_RANK",query,d["totalRecords"],json.dumps([(v.get("fieldName"),[m.get("label") for m in v.get("fieldResult",[])[:3]]) for v in d.get("facetResults",[]) if v.get("fieldName") in ("class","phylum")]),flush=True)
@@ -42,6 +42,15 @@ def monthly():
                 except Exception as e: print("MONTHS error",d["site_id"],km,taxon,str(e)[:60],flush=True)
     with (LOCAL/"months.csv").open("w",newline="") as f:
         w=csv.writer(f);w.writerow(["site","km","taxon",*range(1,13)]);w.writerows(data)
+def check_ala():
+    for d in dossiers():
+        s=d["spatial_and_biome"]
+        for km in (5,15,50):
+            obj=request("https://biocache-ws.ala.org.au/ws/occurrences/search",q="class:Myxogastrea",lat=s["lat"],lon=s["lon"],radius=km,pageSize=0)
+            print("SLIME",json.dumps([d["site_id"],km,obj["totalRecords"]]),flush=True)
+
 if __name__=="__main__":
-    audit()
-    monthly()
+    if "--ala-only" not in sys.argv:
+        audit()
+        monthly()
+    check_ala()

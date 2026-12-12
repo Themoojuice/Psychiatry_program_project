@@ -2,7 +2,7 @@
 import argparse, time, urllib.parse, urllib.request, urllib.error
 from core import *
 
-taxa={"Salticidae":48139,"Maratus":53600,"Myxomycetes":47684,"Agaricomycetes":None}
+taxa={"Salticidae":48139,"Maratus":53600,"Myxomycetes":47684,"Agaricomycetes":50814}
 disabled=set()
 def get(url):
     host=urllib.parse.urlsplit(url).netloc
@@ -49,7 +49,7 @@ def sweep(sites,live,habitat=None):
                 src="https://api.inaturalist.org/v1/observations/"
                 requests={"inat_species":src+"species_counts?"+urllib.parse.urlencode(a),
                           "inat_observers":src+"observers?"+urllib.parse.urlencode(a),
-                          "ala_records":"https://biocache-ws.ala.org.au/ws/occurrences/search?"+urllib.parse.urlencode(dict(q={"Salticidae":"family","Maratus":"genus"}.get(name,"class")+":"+name,lat=g["lat"],lon=g["lon"],radius=radius,pageSize=0))}
+                          "ala_records":"https://biocache-ws.ala.org.au/ws/occurrences/search?"+urllib.parse.urlencode(dict(q={"Salticidae":"family","Maratus":"genus"}.get(name,"class")+":"+("Myxogastrea" if name=="Myxomycetes" else name),lat=g["lat"],lon=g["lon"],radius=radius,pageSize=0))}
                 r=dict(site=d["site_id"],radius_km=radius,taxon=name,checked=date.today().isoformat() if live else "")
                 errors=[]
                 for kind,url in requests.items():
