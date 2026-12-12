@@ -1,18 +1,18 @@
 """Screen mapped public walking features. No private addresses or individual data."""
-import urllib.parse,urllib.request,urllib.error,time,math,json
+import sys,urllib.parse,urllib.request,urllib.error,time,math,json
 from core import rows
 def stat(r):
     lat,lon=map(float,(r["lat"],r["lon"]))
     a=f"(around:2200,{lat},{lon})"
     q=f"""[out:json][timeout:35];(
     way["highway"~"^(footway|cycleway|path|pedestrian|track)$"]{a};
-    nwr["shop"~"^(supermarket|convenience)$"]{a};
-    nwr["leisure"~"^(park|nature_reserve)$"]{a};
+    nw["shop"~"^(supermarket|convenience)$"]{a};
+    nw["leisure"~"^(park|nature_reserve)$"]{a};
     node["highway"="bus_stop"]{a};
     node["highway"="crossing"]{a};
     );out geom;"""
     # Geometry is needed to clip lengths. A feature vertex is only a proximity proxy.
-    u="https://overpass-api.de/api/interpreter?"+urllib.parse.urlencode({"data":q})
+    u="https://overpass.private.coffee/api/interpreter?"+urllib.parse.urlencode({"data":q})
     req=urllib.request.Request(u,headers={"User-Agent":"RegionalCampusStudy/1.0 (+https://github.com/Themoojuice/Psychiatry_program_project)"})
     with urllib.request.urlopen(req,timeout=65) as f: obj=json.load(f)
     if obj.get("remark"): raise ValueError(obj["remark"][:110])
@@ -47,9 +47,11 @@ def stat(r):
             if tags.get("shop")=="supermarket": close["supermarket"].append(rec)
     print("TRAIL",json.dumps([r["site"],*[round(v) for v in lengths.values()],crossings,{k:[len(v),sorted(v)[:2]] for k,v in close.items()},obj.get("osm3s",{}).get("timestamp_osm_base")]),flush=True)
 if __name__=="__main__":
-    for r in rows("config/nearby.csv"):
+    for r in rows("config/public_areas.csv"):
+        if len(sys.argv)>1 and r["site"] not in sys.argv[1:]: continue
+        if len(sys.argv)==1 and r["site"] not in {s["site"] for s in rows("config/nearby.csv")}: continue
         try: stat(r)
         except Exception as e:
             print("GAP",r["site"],type(e).__name__,str(e)[:140],flush=True)
             if getattr(e,"code",None) in (401,403,429): break
-        time.sleep(10)
+        time.sleep(12)
