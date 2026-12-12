@@ -1,0 +1,17 @@
+name: Additional public catchments
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/complete_radii.py']
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 scripts/complete_radii.py

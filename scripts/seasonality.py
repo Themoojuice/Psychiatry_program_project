@@ -26,9 +26,9 @@ def audit():
             d=request(base_url,q=query,facets="class,phylum",pageSize=0)
             print("ALA_RANK",query,d["totalRecords"],json.dumps([(v.get("fieldName"),[m.get("label") for m in v.get("fieldResult",[])[:3]]) for v in d.get("facetResults",[]) if v.get("fieldName") in ("class","phylum")]),flush=True)
         except Exception as e: print("ALA error",query,type(e).__name__)
-def monthly():
+def monthly(sites=None):
     data=[]
-    for d in dossiers():
+    for d in (dossiers() if sites is None else sites):
         s=d["spatial_and_biome"]
         for km in (15,50):
             for taxon,tid in taxa.items():
