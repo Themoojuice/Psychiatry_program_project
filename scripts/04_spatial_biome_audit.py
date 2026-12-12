@@ -1,12 +1,19 @@
 """Aggregate public ecological lookups. User-supplied route work is strictly local."""
-import argparse, time, urllib.parse, urllib.request
+import argparse, time, urllib.parse, urllib.request, urllib.error
 from core import *
 
 taxa={"Salticidae":48139,"Maratus":53600,"Myxomycetes":47684,"Agaricomycetes":None}
+disabled=set()
 def get(url):
+    host=urllib.parse.urlsplit(url).netloc
+    if host in disabled: raise RuntimeError("paused after rate or permission response")
     time.sleep(1.2)
     req=urllib.request.Request(url,headers={"User-Agent":"RegistrarSiteComparison/0.1"})
-    with urllib.request.urlopen(req,timeout=30) as f: return json.load(f)
+    try:
+        with urllib.request.urlopen(req,timeout=15) as f: return json.load(f)
+    except urllib.error.HTTPError as e:
+        if e.code in (401,403,429): disabled.add(host)
+        raise
 
 def discovery(rarity,diversity,observers,radius):
     if observers is None or observers<=0: return None
@@ -26,12 +33,18 @@ def circles(d,rkm):
 
 def sweep(sites,live,habitat=None):
     out=[]; features=[]
+    active=dict(taxa)
+    if live:
+        try:
+            for t in get("https://api.inaturalist.org/v1/taxa?q=Agaricomycetes&rank=class&is_active=true")["results"]:
+                if t.get("name")=="Agaricomycetes": active["Agaricomycetes"]=int(t["id"]); break
+        except Exception: pass
     for d in sites:
         g=d["spatial_and_biome"]
         for radius in (5,15,50):
             features.append(circles(d,radius))
             common=dict(lat=g["lat"],lng=g["lon"],radius=radius,quality_grade="research",verifiable="true",per_page=1)
-            for name,taxid in taxa.items():
+            for name,taxid in active.items():
                 a=dict(common,**({"taxon_id":taxid} if taxid else {"taxon_name":name}))
                 src="https://api.inaturalist.org/v1/observations/"
                 requests={"inat_species":src+"species_counts?"+urllib.parse.urlencode(a),
@@ -43,6 +56,7 @@ def sweep(sites,live,habitat=None):
                     r[kind+"_url"]=url; r[kind]=""
                     if live:
                         try:
+                            if kind.startswith("inat") and not taxid: raise ValueError("Unresolved taxon")
                             j=get(url)
                             v=j["totalRecords" if kind=="ala_records" else "total_results"]
                             if not isinstance(v,int) or v<0: raise ValueError()
@@ -54,6 +68,7 @@ def sweep(sites,live,habitat=None):
                         r["discovery_index"]=discovery(float(x["rarity"]),float(x["diversity"]),r["inat_observers"],radius)
                 r["status"]=" | ".join(errors) or ("Check taxon mapping and scope" if live else "planned")
                 out.append(r)
+                if live: print("AGGREGATE",json.dumps([r[k] for k in ("site","radius_km","taxon","inat_species","inat_observers","ala_records","status")]+[taxid]),flush=True)
     write(LOCAL/"radii.csv",out)
     (LOCAL/"radii.geojson").write_text(json.dumps({"type":"FeatureCollection","features":features}),encoding="utf-8")
 

@@ -1,0 +1,28 @@
+name: Public biodiversity survey
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['config/public_survey.json']
+permissions:
+  contents: read
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Query public campus buffers and retain totals only
+        run: python3 scripts/04_spatial_biome_audit.py --live
+      - name: Summarise coverage
+        run: |
+          python3 - <<'PY'
+          import csv
+          with open('local/radii.csv') as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==60
+          for key in ('inat_species','inat_observers','ala_records'):
+              print(key, sum(r[key]!='' for r in rows), 'out of',len(rows))
+          PY
