@@ -1,6 +1,18 @@
-# A practical first quarter · 13 December 2026
+# A practical first quarter · 16 December 2026
 
 **Seek one supervised, single-base term of 6–12 weeks with predictable finishes, a nearby room and no compulsory driving.** Ask about a paid extension before arranging a second move. The strongest reason to take a shorter role is a genuine test of liaison psychiatry or a substantial improvement in earnings for the time committed. Every option below is on hold. The dates model a hypothetical mid-January changeover.
+
+## Five regional leads within the original geography
+
+1. **Latrobe liaison** for the work and living arrangement trial. Check a late start and room first.
+2. **Shepparton PARC** for weekday hours if the residential unit and lodging match.
+3. **Maryborough community** for a full advertised fortnight. Move this to first if neither Victorian service will split.
+4. **Bendigo** if a short term or extension works. Check rotation, licence conditions and the half-day arrangement.
+5. **Launceston Northside** in March only if relief, call and travel work.
+
+Mildura and Bunbury require fresh dates. Darwin, metropolitan and NSW options are separate comparisons. [The operational review](operational_review.md) covers supervision, current institutional warnings and a weekday grocery trip beside Latrobe.
+
+**16 December recheck.** The public pages for Latrobe, Shepparton, Maryborough, Tiwi, New Town, Fremantle and the longer Melbourne appointment still display the dates below. Search results can be cached. Live availability and eligibility are unresolved. The two original indexes and ecological data remain a 13 December snapshot.
 
 ## Priority enquiries
 
@@ -24,6 +36,14 @@ The [agency index](https://medrecruit.medworld.com/jobs/listing/registrar/psychi
 - [Hobart CL](https://www.cmr.com.au/job/registrar-career-medical-officer-locum-position/?wpv-work-type%5B%5D=locum) has 4–29 January day work at $1,400/day with call. [Skilled 231699](https://www.skilledmedical.com/job/231699/registrar-pho-psychiatry-southern-tas) has the same service and dates. Confirm call intensity and housing before seeking a split. [Southern Queensland 231891](https://www.skilledmedical.com/job/231891/registrar-pho-psychiatry-south-eastern-qld) describes ward or video community work without call, but only to January 22.
 - [Skilled 232105](https://www.skilledmedical.com/job/232105/registrar-pho-psychiatry-metropolitan-tas) has Northside dates and a northern Tasmanian inpatient description with contradictory metro information. Get the exact base and two recent signed clinical references. [232675](https://www.skilledmedical.com/job/232675/senior-registrar-cmo-psychiatry-metropolitan-tas) has New Town dates but no clarification on the 24-hour wording.
 
+## NSW exception test · $200 per hour
+
+[Medlo](https://medlo.com.au/locum-jobs/psychiatry/registrar) returned [23 registrar listings](../data/medlo_market.csv) across three pages, all NSW. Eleven end on or after 18 January. They may overlap the other agency lists. The [rate comparison](https://medlo.com.au/doctor-salary-australia/registrar) displays $158/h for psychiatry across 3,978 shifts. A $200/h quote is 26.6% higher. This comparison cannot establish a time-series spike.
+
+- **Manning** [18–22 January](https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwjthkox000008js2wxy7hj1) and [25–29 January](https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwjtjc26000009l20bm7cfvf) show five 08:30–17:00 shifts each. That is 85 listed hours or $17,000, including the 26th. Nine shifts of eight paid hours would be $14,400. The listing describes two teams sharing 20 beds with high-observation capacity. Require the actual ward roster, senior attendance, junior support, ED duties, holiday rate, housing and flights. If cover is sustained, it could be a short earnings option. Avoid assuming this intensity suits a recovery period.
+- **Armidale** [18–22 January](https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwbmsx5x000908l69iat326l) lists $8,500 for 42.5 hours. The mix includes community work and hospital reviews. Check duty travel. Both sites appear under Hunter New England. A Waratah label in a search result is insufficient for choosing housing.
+- [Bathurst liaison](https://medlo.com.au/locum-jobs/reg-psych-locum-at-bathurst-nsw-job_cmvrbwnk8000709ju06cw3flo) at $150/hour has accommodation and no call advertised, with one applicant preferred. [Lismore](https://medlo.com.au/locum-jobs/reg-psych-locum-at-lismore-nsw-job_cmwd27qnc000009l5g0593t84) from 1 February to 30 April lists 65 afternoon shifts, 14:00–22:30 with call and callbacks. Neither meets the price exception.
+
 ## What the arithmetic changes
 
 1. If nine are available, nine paid eight-hour shifts at $160/hour yield $11,520. Nine days at $1,050 yield $9,450. The $2,070 difference disappears if extra costs and unpaid time outweigh it. The $1,050 rate matches $160/hour at 6 h 34 min, assuming the same inclusions. Check [26 January](https://www.qld.gov.au/recreation/travel/holidays/public).
@@ -41,9 +61,9 @@ The [agency index](https://medrecruit.medworld.com/jobs/listing/registrar/psychi
 
 ## Coverage and clinical safeguards
 
-The [second index](../data/skilled_market.csv) yielded 114 unique references, 84 registrar/PHO and 30 senior registrar/CMO, from [eleven non-empty result pages](https://github.com/Themoojuice/Psychiatry_program_project/actions/runs/48992195440). Reviewed 77 detail pages with headings ending on or after 18 January or open-ended. Only 13 have explicit end dates extending into February or later. An ongoing Queensland heading ends in January in the body. Counts refer to these two agency snapshots only. Clinical flags are prompts, including negative mentions.
+The [second index](../data/skilled_market.csv) yielded 114 unique references, 84 registrar/PHO and 30 senior registrar/CMO, from [eleven non-empty result pages](https://github.com/Themoojuice/Psychiatry_program_project/actions/runs/48992195440). Reviewed 77 detail pages with headings ending on or after 18 January or open-ended. Only 13 have explicit end dates extending into February or later. An ongoing Queensland heading ends in January in the body. Treat the two agencies and Medlo as overlapping. Clinical flags are prompts, including negative mentions.
 
-The [national index pass](https://github.com/Themoojuice/Psychiatry_program_project/actions/runs/48989725511) yielded 112 distinct Australian ad IDs from seven pages, 46 localities. Of 65 indexed through 18 January or later, 64 detail pages were readable and one Orange ad was unavailable. Nine headers extend to February or later, six in NSW. Goulburn and Dalby show why an index end date cannot establish the last shift. Some listings are discrete days. Missing starts stay blank. [Earlier agency checks](../data/vacancies.csv) overlap this pass. Do not add the two counts. There is no complete national vacancy feed.
+**Medrecruit only.** The [national index pass](https://github.com/Themoojuice/Psychiatry_program_project/actions/runs/48989725511) yielded 112 distinct Australian ad IDs from seven pages, 46 localities. Of 65 indexed through 18 January or later, 64 detail pages were readable and one Orange ad was unavailable. Nine headers extend to February or later, six in NSW. Goulburn and Dalby show why an index end date cannot establish the last shift. Some listings are discrete days. Missing starts stay blank. [Earlier agency checks](../data/vacancies.csv) overlap this pass. Do not add the two counts. There is no complete national vacancy feed.
 
 | Jurisdiction | IDs | End ≥ 18 Jan | End ≥ 1 Feb |
 | --- | ---: | ---: | ---: |

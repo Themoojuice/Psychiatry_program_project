@@ -11,7 +11,7 @@
   "ask": "Request a split and an extension, precise PARC location, daytime bed load, off-site duties and cover for deterioration.",
   "training": "Goulburn Valley Health was listed with three estimated first-year places. No automatic transition.",
   "mentor": "Ask what the medical review sessions cover, the consultant attendance pattern and who manages after-hours escalation.",
-  "warning": "Two similar adverts may overlap. The service describes a community residence. Main hospital distances could mislead.",
+  "warning": "Two similar adverts may overlap. The service describes a community residence. Main hospital distances could mislead. PARC is listed on Monash Street. Verify travel from the actual room.",
   "kill_switch_pass": null,
   "gates": {
     "cover": {
@@ -88,17 +88,29 @@
     "pmd_risk_score": null,
     "door_to_desk_km": null,
     "sealed_or_trail_pct": null,
-    "inat_salticidae_15km_species": null,
+    "inat_salticidae_15km_species": 12,
     "inat_observer_saturation": null,
     "peak_phenology_months": [],
     "doi": null,
-    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "counts_note": "Research-grade taxon labels. See the filtered two-part names separately. Counts do not establish access or likely finds.",
     "campus_counts": {
       "5": {
         "Salticidae": 12,
         "Maratus": 2,
         "Myxomycetes": 1,
         "Agaricomycetes": 12
+      },
+      "15": {
+        "Salticidae": 12,
+        "Maratus": 2,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 14
+      },
+      "50": {
+        "Salticidae": 20,
+        "Maratus": 4,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 44
       }
     }
   },

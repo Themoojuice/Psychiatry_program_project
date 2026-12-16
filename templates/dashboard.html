@@ -125,7 +125,7 @@ function status(){
 function ecology(g) {
  if(!g.campus_counts)return '';
  const nm=['Salticidae','Maratus','Myxomycetes','Agaricomycetes'];
- return '<div><h3>Recorded species by search radius</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th>iNaturalist</th><th>5 km</th><th>15 km</th><th>50 km</th></tr></thead><tbody>'+nm.map(n=>'<tr><td>'+n+'</td>'+[5,15,50].map(k=>'<td class="text-end">'+esc(g.campus_counts[k]?.[n]??"—")+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="text-small text-muted">Research grade · 13 Dec 2026. Nested circles, unequal survey effort. Maratus is included in Salticidae.</div></div>'
+ return '<div><h3>Recorded taxon labels by search radius</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th>iNaturalist</th><th>5 km</th><th>15 km</th><th>50 km</th></tr></thead><tbody>'+nm.map(n=>'<tr><td>'+n+'</td>'+[5,15,50].map(k=>'<td class="text-end">'+esc(g.campus_counts[k]?.[n]??"—")+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><div class="text-small text-muted">Research grade · 13 Dec 2026. Nested circles, unequal survey effort. Maratus is included in Salticidae.</div></div>'
 }
 function detail(){
  let s=getD(),g=s.spatial_and_biome,q=quotes[s.site_id];

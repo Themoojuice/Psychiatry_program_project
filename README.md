@@ -1,14 +1,14 @@
 # Psychiatry placements across Australia · 2027
 
-**13 December 2026 · AUD · 10 detailed enquiries · zero cleared bookings**
+**16 December 2026 update · 13 December baseline · AUD · 10 detailed enquiries · zero cleared bookings**
 
 Start with [the first-quarter comparison](outputs/decision.md). Test a continuous term, then compare a January liaison or recovery-unit block with February adult outpatient work. The clinical question and the training decision have different time horizons.
 
-- [Download the complete project](https://github.com/Themoojuice/Psychiatry_program_project/archive/refs/heads/main.zip), extract it and open **outputs/START_HERE.html**. Browse both recruitment indexes, compare two blocks, review training pathways and explore the natural history lists. Follow the scorecard link for individual net pay and six checks. The tools work offline.
+- [Download the complete project](https://github.com/Themoojuice/Psychiatry_program_project/archive/refs/heads/main.zip), extract it and open **outputs/START_HERE.html**. Browse three recruitment indexes, compare two blocks, review training pathways and explore the natural history lists. Follow the scorecard link for individual net pay and six checks. The tools work offline.
 - [Training](outputs/training_pathways.md) covers 15 programme entries and 47 services or locations. Look for actual epilepsy, neuropsychiatry, consultation and liaison duties, and supervised access.
-- [Fieldwork](outputs/daily_fieldwork.md) covers 55 public points, 110 taxon lists, monthly activity at 13 locations and 14 neighbourhood screens. [Travel rules](outputs/mobility.md) and actual living arrangements need independent confirmation.
-- [The market snapshot](data/national_market.csv) contains 112 Australian ad IDs at 46 localities. [Skilled Medical](data/skilled_market.csv) adds a second index of 114 references including senior roles. [The first review](outputs/elimination_log.md) began with [34 areas](config/candidate_universe.csv) and [23 curated records](data/vacancies.csv) across agencies. They overlap. An ad ID cannot establish an unfilled vacancy.
-- [Playbook and ten questions](outputs/2027_execution_playbook.md) · [evidence limits](outputs/evidence.md) · [site files](dossiers) · [larger-radius survey](outputs/field_results.md).
+- [Fieldwork](outputs/daily_fieldwork.md) covers 55 public points, 110 taxon lists, monthly activity at 13 locations and 14 neighbourhood screens. All ten dossiers now have 5, 15 and 50 km queries and 15 and 50 km seasonal series. [Travel rules](outputs/mobility.md) and actual living arrangements need independent confirmation.
+- [The market snapshot](data/national_market.csv) contains 112 Australian ad IDs at 46 localities. [Skilled Medical](data/skilled_market.csv) adds a second index of 114 references including senior roles. [Medlo](data/medlo_market.csv) includes 23 NSW listings in the registrar search. [The first review](outputs/elimination_log.md) began with [34 areas](config/candidate_universe.csv) and [23 curated records](data/vacancies.csv) across agencies. They overlap. An ad ID cannot establish an unfilled vacancy.
+- [Operational evidence and outstanding checks](outputs/operational_review.md) · [Playbook and ten questions](outputs/2027_execution_playbook.md) · [evidence limits](outputs/evidence.md) · [site files](dossiers) · [larger-radius survey](outputs/field_results.md).
 
 No named staff room, local MTS result, actual hours, individual indemnity premium, guaranteed 2028 post or final placement has been established. Verify occupation, housing, roster, travel and supervision. Nothing contacts employers, represents applicants or books work.
 

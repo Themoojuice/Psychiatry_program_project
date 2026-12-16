@@ -83,11 +83,11 @@ class Screening(unittest.TestCase):
         for area in read("outputs/search_areas.geojson")["features"]:
             g=area["geometry"]
             if g["type"]=="Polygon": self.assertEqual(g["coordinates"][0][0],g["coordinates"][0][-1])
-        self.assertEqual(len(rows("outputs/field_queries.csv")),60)
+        self.assertEqual(len(rows("outputs/field_queries.csv")),120)
     def test_field_snapshot(self):
         sites={d["site_id"]:d["spatial_and_biome"] for d in dossiers()}
         data=rows("data/campus_observations.csv")
-        self.assertEqual(len(data),60)
+        self.assertEqual(len(data),120)
         items={(r["site"],int(r["km"]),r["taxon"]):r for r in data}
         for s in {i[0] for i in items}:
             g=sites[s]
@@ -101,7 +101,7 @@ class Screening(unittest.TestCase):
                     vals=[int(items[s,k,t][key]) for k in (5,15,50)]
                     self.assertEqual(vals,sorted(vals))
         months=rows("data/seasonality.csv")
-        self.assertEqual(len(months),40)
+        self.assertEqual(len(months),80)
         self.assertEqual({(r["site"],int(r["km"]),r["taxon"]) for r in months},{k for k in items if k[1]!=5})
         self.assertTrue(all(len(r)==15 and all(int(x)>=0 for x in list(r.values())[3:]) for r in months))
     def test_national_stays_national(self):

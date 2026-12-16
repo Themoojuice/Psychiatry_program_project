@@ -13,25 +13,33 @@ table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}th,td{
 .species{columns:3 205px}.species a{display:block;padding:3px 0;break-inside:avoid;font:italic 17px/1.4 Georgia,serif}.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:8px 0 18px}.months span{font-size:13px;text-align:center;padding:5px 0;border-radius:3px;font-variant-numeric:tabular-nums}.months b{display:block;font-weight:600}.metric{font:30px Georgia,serif;margin:5px 0;color:var(--ink)}footer{border-top:1px solid var(--rule);margin-top:24px;padding:18px 0;font-size:13px;color:#50685f}
 @media(max-width:600px){.wrap{padding:17px 14px}.bar>label{flex-basis:135px}nav{gap:6px}nav button{font-size:14px;padding:8px}.months{grid-template-columns:repeat(6,minmax(0,1fr))}article,.panel,details{padding:13px}.scroll{max-height:62vh}}
 </style></head>
-<body><header><div class="wrap"><div class="eyebrow">Field notes &nbsp; / &nbsp; Australia &nbsp; / &nbsp; 13 December 2026</div>
+<body><header><div class="wrap"><div class="eyebrow">Field notes &nbsp; / &nbsp; Australia &nbsp; / &nbsp; 13 December survey · Updated 16 December 2026</div>
 <h1>Psychiatry placements in 2027</h1><p>Plan a term, compare life around the hospital and keep training options open.</p>
 <nav aria-label="Sections"><button data-view="home">Start here</button><button data-view="jobs">Advertisements</button><button data-view="calendar">Two blocks</button><button data-view="nature">Fieldwork</button><button data-view="academy">Training</button></nav></div></header>
 <main class="wrap"><noscript>Enable JavaScript for the local calculations. The reports and CSVs work without it.</noscript>
 <section id="home"><div class="eyebrow accent">First quarter · enquiry order</div><h2>Secure the longer term first</h2>
 <p>Look for predictable finishes, a room near the unit and reliable senior cover. A short January placement has to earn the cost of a second move. Confirm the February roster before committing to either journey.</p>
 <div class="info warn"><b>All ten appointments remain on hold.</b> Check cover, workload, fatigue, housing, credentialing and driving duties. A walkable campus can be enough if visits and call-outs are also covered.</div>
-<div class="bar"><a href="finalist_scorecard.html"><b>Open the ten-site scorecard and net pay calculator ↗</b></a> &nbsp; <a href="decision.md">Read full comparison</a></div>
+<div class="bar"><a href="finalist_scorecard.html"><b>Open the ten-site scorecard and net pay calculator ↗</b></a> &nbsp; <a href="decision.md">Read full comparison</a> · <a href="operational_review.md">Check staff and housing evidence</a></div>
 <div id="cards" class="grid"></div>
+<div class="info"><strong>NSW price check · $200/h</strong><p>Medlo lists two consecutive Manning inpatient weeks with 85 hours ($17,000). Armidale has a community week at the same rate. Confirm the base, holiday, breaks, housing and cover. NSW public remains outside the default shortlist.</p><a href="https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwjthkox000008js2wxy7hj1" target="_blank" rel="noreferrer">Manning 18–22 Jan</a> · <a href="https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwjtjc26000009l20bm7cfvf" target="_blank" rel="noreferrer">Manning 25–29 Jan</a> · <a href="https://medlo.com.au/locum-jobs/reg-psych-locum-at-hunter-new-england-mental-health-service-nsw-job_cmwbmsx5x000908l69iat326l" target="_blank" rel="noreferrer">Armidale 18–22 Jan</a></div>
 <h3>Keep the training decision separate</h3><p>Austin and Metro North warrant a closer look for seizure-related psychiatry. Test Royal Melbourne for complex diagnostic work and Latrobe for regional liaison. Prepare by March, ahead of the next recruitment cycle.</p>
 <p><a href="2027_execution_playbook.md">Ten questions and exit plan</a> · <a href="training_pathways.md">Programme evidence</a> · <a href="daily_fieldwork.md">Field survey</a> · <a href="mobility.md">Travel rules</a></p></section>
 <section id="jobs" hidden><h2>Search the public market</h2><p>Each row is an advertisement. The same post can appear more than once. Dates may span isolated shifts. Recheck the actual terms and status with a single representative.</p>
-<div class="bar"><label>Source<select id="source"><option value="j">Medrecruit index</option><option value="a">Cross-checks</option><option value="b">Skilled Medical</option></select></label>
+<div class="bar"><label>Source<select id="source"><option value="j">Medrecruit index</option><option value="a">Cross-checks</option><option value="b">Skilled Medical</option><option value="d">Medlo · NSW</option></select></label>
 <label>Text or reference<input id="keyword" placeholder="e.g. Tiwi, CMO, PARC"></label><label>Jurisdiction<select id="state"><option value="">All states</option></select></label>
 <label>End on or after<input id="after" type="date" value="2027-01-18"></label><button id="reset">Show all dates</button></div>
 <div id="total" aria-live="polite"></div><div id="results"></div><p class="small">Dates and flags are a screen for follow-up. A mention of call can include an explicit exemption. A blank date, grade or benefit is unresolved. NSW public and metropolitan exceptions are shown for context. Archive rows may already have closed.</p></section>
 <section id="calendar" hidden><h2>What would two blocks actually cover?</h2>
 <p>These are editable scenarios in AUD. January tails assume permission for a partial term. Compare paid shifts, time constrained and gaps between contracts. The initial Latrobe example assumes seven days from a potential Monday–Thursday match. A nine-day test is also available. Replace every assumption with the written offer.</p>
-<div class="grid" id="plans"></div><div id="answer" aria-live="polite"></div><p class="small">Rates may include super. Subtracting expenses here does not estimate tax or disposable income. The tool counts inclusive calendar days, with no assumption of holiday or weekend pay. A free day between jobs may be inadequate for rest and relocation. Allow for cancellations.</p><a href="finalist_scorecard.html">Compare individual after-tax scenarios</a></section>
+<div class="grid" id="plans"></div><div id="answer" aria-live="polite"></div><p class="small">Rates may include super. Subtracting expenses here does not estimate tax or disposable income. The tool counts inclusive calendar days, with no assumption of holiday or weekend pay. A free day between jobs may be inadequate for rest and relocation. Allow for cancellations.</p><details id="twoTax"><summary>What could be left after both PAYG blocks?</summary>
+<p>For two Australian resident PAYG terms in the same financial year. This applies the marginal tax calculation once and keeps super out of spendable cash. Actual withholding and pay dates will differ.</p>
+<div class="bar"><label>Block 1 super<select id="super0"><option value="">Check terms</option><option value="in">12% included</option><option value="add">12% on top</option></select></label>
+<label>Block 2 super<select id="super1"><option value="">Check terms</option><option value="in">12% included</option><option value="add">12% on top</option></select></label>
+<label>Other taxable income in this FY · $<input id="prior" type="number" step="any" min="40000" placeholder="Excluding both terms"></label>
+<label>Living costs / week · $<input id="weekly" type="number" min="0" step="any" placeholder="Including weeks off"></label></div>
+<div id="cash" aria-live="polite"></div>
+<p class="small">Assumes all quoted pay qualifies for 12% super, ordinary resident tax bands for 2026–27 or 2027–28, full 2% Medicare levy, no deductions or offsets. Excludes HELP, Medicare levy surcharge, contribution caps and additional liabilities. Enter total other taxable income for the year, including subsequent work. Keep weekly costs separate from block expenses above. The $40,000 minimum for other income is a calculator limit. <a href="evidence.md">Assumptions and tax references</a>.</p></details><a href="finalist_scorecard.html">Compare individual after-tax scenarios and other structures</a></section>
 <section id="nature" hidden><h2>What’s different within five kilometres?</h2>
 <p>Compare research-grade iNaturalist lists around 55 public reference points. Use your own scientific names to refine the list. Observer effort, season, identification and access all matter.</p>
 <div class="bar"><label>Explore<select id="place"></select></label><label>Reference list<select id="base"></select></label><label>Group<select id="kind"><option>Salticidae</option><option>Agaricomycetes</option></select></label></div>
@@ -44,7 +52,7 @@ table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}th,td{
 <section id="academy" hidden><h2>Choose a place to learn</h2><p>Ask which registrar personally sees a new case, gets feedback and returns for the diagnostic outcome. Get an example timetable and a recent trainee’s independent account.</p><div id="clinical" class="grid"></div>
 <div class="info"><b>Prepare by March 2027.</b> Victoria’s previous cycle opened in April. Seek the new dates and verify any mid-year opening directly. Confirm compulsory travel and rotation rights before ranking. <a href="training_pathways.md">Read the training plan</a></div>
 <label>Jurisdiction<select id="zone"><option value="">All programmes</option></select></label><div id="directory"></div></section>
-<footer>13 December 2026 AEST · Public snapshot · All calculations run locally. Personal edits are temporary. External evidence links need internet. <a href="https://github.com/Themoojuice/Psychiatry_program_project" rel="noreferrer" target="_blank">Source files</a></footer></main>
+<footer>13 December survey · Updated 16 December 2026 AEST · Public snapshot · All calculations run locally. Personal edits are temporary. External evidence links need internet. <a href="https://github.com/Themoojuice/Psychiatry_program_project" rel="noreferrer" target="_blank">Source files</a></footer></main>
 <script type="application/json" id="data">@@DATA@@</script><script>
 'use strict';
 const $=id=>document.getElementById(id),D=JSON.parse($('data').textContent),val=id=>$(id).value,html=(id,s)=>$(id).innerHTML=s;
@@ -69,7 +77,7 @@ const states=['ACT','NSW','NT','QLD','SA','TAS','VIC','WA'];
 for(let id of ['state','zone'])$(id).innerHTML+=options(states.map(x=>[x,x]));
 function jobs(){
 const k=val('source'),q=val('keyword').trim().toLowerCase(),deadline=val('after'),st=val('state');
-const data=D[k].map(x=>k==='j'?[x[0],x[1],x[2],x[3],x[4],x[5],x[6]?money(x[6])+'/'+x[7]:'TBA',x.slice(8,12).filter(Boolean).join(' · '),x[12]]:k==='b'?x:[x[8],D.states[x[1]],x[1].replaceAll('_',' '),x[2],x[3],x[4],x[5]?money(x[5])+'/'+x[6]:'TBA',x[9]+' · Super '+x[7],x[10]]);
+const data=D[k].map(x=>k==='j'?[x[0],x[1],x[2],x[3],x[4],x[5],x[6]?money(x[6])+'/'+x[7]:'TBA',x.slice(8,12).filter(Boolean).join(' · '),x[12]]:(k==='b'||k==='d')?x:[x[8],D.states[x[1]],x[1].replaceAll('_',' '),x[2],x[3],x[4],x[5]?money(x[5])+'/'+x[6]:'TBA',x[9]+' · Super '+x[7],x[10]]);
 const subset=data.filter(x=>(!st||x[1]===st)&&(!deadline||!x[5]||x[5]>=deadline)&&x.join(' ').toLowerCase().includes(q)).sort((a,b)=>b[5].localeCompare(a[5])||a[2].localeCompare(b[2]));
 html('total','<strong>'+subset.length+' of '+data.length+' ad records</strong> · Includes any open-ended headings. Check their details carefully.');
 html('results',subset.length?table(['Area / source','Stream or grade','Start','End','Quote','Screening note'],subset.map(x=>['<strong>'+esc(x[2])+'</strong><br>'+link(x[8],x[0]),esc(x[3]),esc(x[4]||'Check'),esc(x[5]||'Open?'),esc(x[6]),esc(x[7])])):'<p>No matching records in this source.</p>');
@@ -86,24 +94,36 @@ const blocks=[
 ['Launceston · Northside','03-18','04-02',10,8,1200,0],
 ['Hobart · partial liaison','01-18','01-29',9,8,1400,0],
 ['Latrobe · nine-day test','01-18','01-29',9,8,160,1],
+['Manning · 10 listed shifts','01-18','01-29',10,8.5,200,1],
+['Armidale · listed week','01-18','01-22',5,8.5,200,1],
 ['Custom block','04-10','05-21',25,8,0,1]];
 function input(i,name,label,type='number',suffix=''){return '<label>'+label+'<input type="'+type+'" id="'+name+i+'" '+(type==='number'?'min="0" step="any" ':'')+suffix+'></label>'}
 html('plans',[0,1].map(i=>'<article><label>Block '+(i+1)+'<select id="pick'+i+'">'+options(blocks.map((a,n)=>[n,a[0]]))+'</select></label><div class="bar">'+input(i,'from','Start','date')+input(i,'to','End','date')+input(i,'shift','Paid shifts')+input(i,'hours','Paid hours / shift')+input(i,'rate','Quoted rate · $')+'<label>Basis<select id="unit'+i+'"><option value="1">Per hour</option><option value="0">Per shift</option></select></label>'+input(i,'extra','Extra hours / shift')+input(i,'cost','Uncovered costs · $')+input(i,'travel','Travel + onboarding hours')+'</div><div id="sum'+i+'"></div></article>').join(''));
-function fill(i){let x=blocks[+val('pick'+i)];['from','to','shift','hours','rate','unit','extra','cost','travel'].forEach((k,j)=>$(k+i).value=j<2?'2027-'+x[1+j]:x[j+1]??0);calc()}
+function fill(i){$('super'+i).value='';let x=blocks[+val('pick'+i)];['from','to','shift','hours','rate','unit','extra','cost','travel'].forEach((k,j)=>$(k+i).value=j<2?'2027-'+x[1+j]:x[j+1]??0);calc()}
+function afterPay(x,y){
+let year=d=>new Date(d*86400000).getUTCFullYear()-Number(new Date(d*86400000).getUTCMonth()<6),fy=year(x.from);
+if(year(y.to)!==fy||![2026,2027].includes(fy)){html('cash','Split work at 1 July. This calculation covers one financial year at a time.');return}
+let other=$('prior').valueAsNumber,per=$('weekly').valueAsNumber;
+if(!val('super0')||!val('super1')||!Number.isFinite(other)||other<40000||!Number.isFinite(per)||per<0){html('cash','Enter both super arrangements, other income and weekly costs to calculate.');return}
+let taxable=[x,y].map(v=>v.gross/(val('super'+v.i)==='in'?1.12:1)).reduce((p,q)=>p+q);
+function liability(v){return Math.max(0,Math.min(v,45000)-18200)*(fy===2026?.15:.14)+Math.max(0,Math.min(v,135000)-45000)*.30+Math.max(0,Math.min(v,190000)-135000)*.37+Math.max(0,v-190000)*.45+.02*v}
+let tax=liability(other+taxable)-liability(other),take=taxable-tax-x.c-y.c,days=y.to-x.from+1,spent=days*per/7;
+html('cash','<div class="info"><strong>Estimated remaining cash over '+days+' days</strong><div class="metric">'+money(take-spent)+'</div>Taxable pay '+money(taxable)+' · Estimated incremental tax and levy '+money(tax)+' · Employer super '+money(taxable*.12)+'<br>After tax and block expenses '+money(take)+' or '+money(take/(x.hrs+y.hrs))+'/h committed. Living costs across both terms and the intervening gap total '+money(spent)+'.</div>')}
 function calc(){
+html('cash','Resolve both schedules first.');
 let out=[0,1].map(i=>{let [from,to]=['from','to'].map(k=>$(k+i).valueAsNumber/86400000),a=['shift','hours','rate','extra','cost','travel'].map(k=>$(k+i).valueAsNumber),[n,h,r,e,c,t]=a,days=to-from+1;
 if(!Number.isFinite(days)||days<1||a.some(z=>!Number.isFinite(z)||z<0)||!Number.isInteger(n)||!n||n>days||!h||h+e>24||!r){html('sum'+i,'Check dates, rate, shifts and hours. Use up to one shift per day.');return null}
 let gross=n*r*(+val('unit'+i)?h:1),hrs=n*(h+e)+t;
 html('sum'+i,'<div class="metric">'+money(gross)+'</div>'+days+' calendar days · '+hrs.toLocaleString('en-AU')+' h committed<br><strong>'+money((gross-c)/hrs)+'/h</strong> after listed costs, before tax');
-return {from,to,gross,hrs,c}});
+return {i,from,to,gross,hrs,c}});
 if(out.includes(null)){html('answer','No combined total until both blocks are valid.');return}
 let [x,y]=out.sort((l,r)=>l.from-r.from),gap=y.from-x.to-1;
 if(gap<0){html('answer','<div class="info warn"><b>Overlap of '+(Math.min(y.to,x.to)-y.from+1)+' days.</b> Confirm a split before adding these blocks.</div>');return}
-let combined=x.gross+y.gross,net=combined-x.c-y.c;
+afterPay(x,y);let combined=x.gross+y.gross,net=combined-x.c-y.c;
 html('answer','<div class="info '+(gap<2?'warn':'')+'"><b>'+gap+' full day'+(gap===1?'':'s')+' between terms</b> · '+money(combined)+' quoted · '+money(net)+' after listed costs · '+money(net/(x.hrs+y.hrs))+'/h committed before tax.'+(gap<2?' A rushed move needs a different plan.':'')+'</div>')
 }
 for(let i of [0,1]){$('pick'+i).value=i;$('pick'+i).onchange=()=>fill(i);fill(i)}
-$('plans').oninput=calc;
+$('plans').oninput=calc;$('twoTax').oninput=calc;
 let own=null;
 const ordered=D.p.slice().sort((a,b)=>a[1].localeCompare(b[1]));
 for(let id of ['place','base'])html(id,options(ordered.map(p=>[p[0],p[1]+' · '+p[6]])));

@@ -12,7 +12,7 @@
   "ask": "Require the physical clinic and room, start and finish times, paid hours, confirmation of no driving, and no unplanned ward relief. A supplied vehicle may signal duties involving travel. Request a room by the clinic or a driver.",
   "training": "Top End advertises unaccredited work. College guidance includes August starts. Verify current programme renewal and CL capacity.",
   "mentor": "Ask for a named on-site outpatient supervisor and consult meetings with neurology. The presence of a neurology department alone is insufficient.",
-  "warning": "NT Health distinguishes Parap from Tiwi facilities. No clinic match confirmed. August hospital-wide industrial concern warrants checking current redeployment rules.",
+  "warning": "NT Health distinguishes Parap from Tiwi facilities. No clinic match confirmed. August hospital-wide industrial concern warrants checking current redeployment rules. Reports of delay opening new inpatient beds warrant checking cross-cover.",
   "kill_switch_pass": null,
   "gates": {
     "cover": {
@@ -89,11 +89,11 @@
     "pmd_risk_score": null,
     "door_to_desk_km": null,
     "sealed_or_trail_pct": null,
-    "inat_salticidae_15km_species": null,
+    "inat_salticidae_15km_species": 19,
     "inat_observer_saturation": null,
     "peak_phenology_months": [],
     "doi": null,
-    "counts_note": "Public search totals at the reference point. Confirm the actual base and access.",
+    "counts_note": "Research-grade taxon labels. See the filtered two-part names separately. Counts do not establish access or likely finds.",
     "campus_counts": {
       "1": {
         "Salticidae": 6,
@@ -106,6 +106,18 @@
         "Maratus": 0,
         "Myxomycetes": 1,
         "Agaricomycetes": 21
+      },
+      "15": {
+        "Salticidae": 19,
+        "Maratus": 1,
+        "Myxomycetes": 1,
+        "Agaricomycetes": 46
+      },
+      "50": {
+        "Salticidae": 24,
+        "Maratus": 1,
+        "Myxomycetes": 3,
+        "Agaricomycetes": 63
       }
     }
   },
@@ -127,6 +139,7 @@
     "https://roadsafety.nt.gov.au/_media/documents/towards-zero-road-safety-action-plan-2024-2028.pdf#page=26",
     "https://www.ama.com.au/content/media-releases/Articles/2026/Doctors-and-nurses-demand-urgent-%27Code-Yellow%27-declaration-at-Royal-Darwin-Hospital-amid-ongoing-cri.aspx?name=Doctors-and-nurses-demand-urgent-%27Code-Yellow%27-declaration-at-Royal-Darwin-Hospital-amid-ongoing-cri",
     "https://mapcarta.com/W233929275",
-    "https://www.skilledmedical.com/job/232221/registrar-pho-psychiatry-northern-nt"
+    "https://www.skilledmedical.com/job/232221/registrar-pho-psychiatry-northern-nt",
+    "https://www.abc.net.au/news/2026-11-26/nt-mental-health-emergency-department-presentations-rdh-beds/107425122"
   ]
 }
